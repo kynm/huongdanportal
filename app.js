@@ -1,9 +1,9 @@
 const $=q=>document.querySelector(q), I=name=>icons[name], main=$('main')
 const roles=['Tất cả vai trò','Quản trị viên','Biên tập viên','Cán bộ chính quyền']
-const {filename,navigation,article,content,norm}=guideView(icons)
+const {filename,navigation,article,content,norm}=guideView(icons,service)
 const find=id=>guides.find(g=>g.id===Number(id))
 let saved=[]
-try{saved=JSON.parse(localStorage.getItem('vnportal-saved')||'[]').filter(find)}catch{}
+try{saved=JSON.parse(localStorage.getItem(service.storage)||'[]').filter(find)}catch{}
 function matches(items,q){
  const key=norm(q.trim()),words=key.split(/\s+/)
  return items.filter(g=>{
@@ -17,7 +17,7 @@ function saveButton(id){
  $('#save').setAttribute('aria-pressed',active)
  $('#save').onclick=()=>{
  saved=active?saved.filter(x=>x!==id):[id,...saved]
- try{localStorage.setItem('vnportal-saved',JSON.stringify(saved))}catch{alert('Trình duyệt chỉ cho phép lưu trong phiên này.')}
+ try{localStorage.setItem(service.storage,JSON.stringify(saved))}catch{alert('Trình duyệt chỉ cho phép lưu trong phiên này.')}
  if(onlySaved&&location.pathname.endsWith('/da-luu.html'))render()
  else if(onlySaved)location.replace('da-luu.html'+location.search)
  else saveButton(id)
@@ -38,7 +38,7 @@ function setRoles(values){
  }
  allRoles.checked=!selected.length
 }
-$('.download').innerHTML=I('download')+' Tải tài liệu'
+if($('.download'))$('.download').innerHTML=I('download')+' Tải tài liệu'
 
 function menu(open){
  $('#sidebar').classList.toggle('open',open)
@@ -104,7 +104,7 @@ function render(){
  if(!g||selected.length||$('main h1')?.textContent!==g.title){
   main.innerHTML=g?article(g,selected[0]):`<article><h1>${onlySaved&&!saved.length?'Chưa có hướng dẫn nào được lưu':'Không tìm thấy hướng dẫn'}</h1><a href="index.html">Xem tất cả hướng dẫn</a></article>`
  }
- document.title=$('h1').textContent+' | vnPortal'
+ document.title=$('h1').textContent+' | '+service.name
  if(g){
  updateNext()
  saveButton(g.id)
@@ -146,4 +146,3 @@ function route(){
 }
 window.onhashchange=route
 route()
-

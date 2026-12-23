@@ -136,3 +136,13 @@ article{padding:0}
 .steps li:before{color:var(--blue)}
 }
 .actions{flex-wrap:wrap}
+.label:hover{color:var(--blue)}
+@media(max-width:1090px){
+ .label{display:flex;font-size:13px;padding-left:10px}
+ .bar{gap:10px}
+}
+@media(max-width:580px){
+ .label,.download{font-size:0;gap:0}
+ .label:after{content:'Dịch vụ';font-size:13px}
+ .download svg{display:block}
+}

@@ -2,18 +2,34 @@ const puppeteer=require('puppeteer-core')
 ;(async()=>{
 const browser=await puppeteer.launch({executablePath:process.env.CHROME,headless:true})
 try{
+const assert=require('node:assert/strict')
 const page=await browser.newPage()
-page.on('pageerror',e=>console.log(e.message))
+page.on('pageerror',e=>{throw e})
 page.on('requestfailed',r=>console.log(r.url()))
 await page.goto(require('url').pathToFileURL(process.cwd()+'/index.html').href)
-await page.evaluate(()=>document.fonts.ready)
+const root=page.url()
+for(const width of [390,1280]){
+ await page.setViewport({width,height:920})
+ await page.evaluate(()=>document.fonts.ready)
+ await page.screenshot({path:'build/home'+width+'.png'})
+ assert.equal(await page.evaluate(()=>document.body.scrollWidth),width)
+}
+await page.type('input','doi mat khau')
+assert.equal((await page.$$('.rows a:not([hidden])')).length,1)
+await page.click('#results button')
+await page.click('.card')
+await page.waitForSelector('main[data-id="235"]')
+assert.equal(page.url(),new URL('portal/index.html',root).href)
+await page.goto(new URL('doi-mat-khau.html?role=2',root).href)
+await page.waitForSelector('main[data-id="241"]')
+assert.ok(page.url().endsWith('portal/doi-mat-khau.html?role=2'))
+await page.goto(new URL('portal/index.html',root).href)
 for(const width of [320,390,761,768,1024,1091,1271,1440]){
  await page.setViewport({width,height:960})
  console.log(width,await page.evaluate(()=>[document.body.scrollWidth,document.querySelector('main').scrollWidth]))
  if(width===1440||width===390)await page.screenshot({path:'build/'+width+'.png'})
 }
 
-const assert=require('node:assert/strict')
 assert.equal((await page.$$('nav a')).length,38)
 await page.click('nav a[href="doi-mat-khau.html"]')
 await page.waitForSelector('main[data-id="241"]')
@@ -47,9 +63,9 @@ await page.reload()
 assert.equal((await page.$$('nav a')).length,1)
 await page.setViewport({width:320,height:800})
 await page.click('#toggle')
-await page.click('nav a')
-await page.waitForSelector('main',{visible:true})
-await page.click('#saved')
+await Promise.all([page.waitForNavigation(),page.click('nav a')])
+await page.waitForSelector('main[data-id="235"]',{visible:true})
+await Promise.all([page.waitForNavigation(),page.click('#saved')])
 await page.waitForSelector('#saved[href="da-luu.html"]')
 console.log(await page.evaluate(()=>{
  let overflow=[]
@@ -67,7 +83,3 @@ console.log(await page.evaluate(async()=>{
 }))
 }finally{await browser.close()}
 })()
-
-
-
-

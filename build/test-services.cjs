@@ -1,0 +1,42 @@
+const fs=require('node:fs')
+const path=require('node:path')
+const assert=require('node:assert/strict')
+const puppeteer=require('puppeteer-core')
+const services=require('./services.cjs')
+const root=process.cwd()
+const tmp=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'guide-test-'))
+async function run(){
+ for(const f of ['home.js','guide.js','app.js','style.css','home.css'])fs.copyFileSync(f,path.join(tmp,f))
+ fs.mkdirSync(path.join(tmp,'videos'))
+ fs.copyFileSync('videos/kich-ban.md',path.join(tmp,'videos/kich-ban.md'))
+ services.push({slug:'test',name:'TestDesk',description:'Dịch vụ thử',image:'assets/portal.svg',
+  guides:[{id:235,category:'Cơ bản',title:'Đăng nhập thử',body:[['p','Trang thử nghiệm.']]}],featured:[235]})
+ process.chdir(tmp)
+ require('./site.cjs')
+ const browser=await puppeteer.launch({executablePath:process.env.CHROME,headless:true})
+ try{
+  const page=await browser.newPage()
+  const errors=[]
+  page.on('pageerror',e=>errors.push(e.message))
+  await page.goto(require('node:url').pathToFileURL(path.join(tmp,'index.html')).href)
+  await page.type('input','dang nhap')
+  assert.equal((await page.$$('.rows a:not([hidden])')).length,2)
+  await page.type('input',' testdesk')
+  assert.equal((await page.$$('.rows a:not([hidden])')).length,1)
+  await page.click('.rows a:not([hidden])')
+  await page.waitForSelector('main[data-id="235"]')
+  assert.ok(page.url().endsWith('/test/dang-nhap-thu.html'))
+  await page.click('#save')
+  assert.deepEqual(await page.evaluate(()=>[localStorage['test-saved'],localStorage['vnportal-saved']||null]),['[235]',null])
+  await page.click('#saved')
+  await page.waitForSelector('#save[aria-pressed=true]')
+  assert.equal(await page.$('.download'),null)
+  assert.equal(await page.$('.actions a'),null)
+  assert.deepEqual(errors,[])
+  console.log('Multi-service search and bookmarks OK')
+ }finally{await browser.close()}
+}
+run().finally(()=>{
+ process.chdir(root)
+ if(path.dirname(tmp)===path.resolve(require('node:os').tmpdir())&&path.basename(tmp).startsWith('guide-test-'))fs.rmSync(tmp,{recursive:true})
+})

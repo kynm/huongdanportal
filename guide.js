@@ -1,4 +1,4 @@
-function guideView(icons){
+function guideView(icons,config={}){
 const I=name=>icons[name]
 const jobs={235:'log-in',241:'key-round',245:'users',257:'user-round-cog',378:'newspaper',531:'images',727:'calendar-days',1007:'languages',872:'message-square-text',271:'layout-grid',267:'settings'}
 const escapeHTML=t=>t.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -20,7 +20,7 @@ function content(g){
  return overview+jump+g.body.map(([s,t],i)=>{
  const block=/^\|media[^|]+\|$/.test(t)
  if(block)n++
- let html=escapeHTML(t).replace(/\|(media\/image\d+\.(png|jpeg))\|/g,(_,src)=>block?`<button class="picture" aria-label="Phóng to hình ${n}"><img loading="lazy" src="${src}" alt="${g.body[i+1]?.[0]==='caption'?escapeHTML(g.body[i+1][1]):g.title+' – hình '+n}"></button>`:` <img class="inline" src="${src}" alt="biểu tượng thao tác"> `)
+ let html=escapeHTML(t).replace(/\|(media\/image\d+\.(png|jpeg))\|/g,(_,src)=>block?`<button class="picture" aria-label="Phóng to hình ${n}"><img loading="lazy" src="../${src}" alt="${g.body[i+1]?.[0]==='caption'?escapeHTML(g.body[i+1][1]):g.title+' – hình '+n}"></button>`:` <img class="inline" src="../${src}" alt="biểu tượng thao tác"> `)
  if(block)return html
  if(s==='h')return '<h2>'+html+'</h2>'
  if(s==='li')html=html.replace(/^([^:<]{2,46}:)/,'<strong>$1</strong>')
@@ -30,7 +30,7 @@ function content(g){
 function article(g,role=0,next=null){
  return `<article>
  <div class="toolbar"><div class="crumb">${I('book-open')} Hướng dẫn ${I('chevron-right')} ${g.category}</div>
- <div class="actions"><a href="videos/${['quan-tri','quan-tri','bien-tap','chinh-quyen'][g.role||role||0]}.html">${I('images')} Video theo vai trò</a><button id="save"></button><button id="print" aria-label="In hướng dẫn" title="In hướng dẫn">${I('printer')}</button></div></div>
+ <div class="actions">${config.videos?`<a href="../${config.videos}/${['quan-tri','quan-tri','bien-tap','chinh-quyen'][g.role||role||0]}.html">${I('images')} Video theo vai trò</a>`:''}<button id="save"></button><button id="print" aria-label="In hướng dẫn" title="In hướng dẫn">${I('printer')}</button></div></div>
  <h1>${g.title}</h1>${content(g)}
  <div class="next">${next?`<a href="${filename(next)}">${next.title} ${I('arrow-right')}</a>`:''}</div>
  </article>`

@@ -1,6 +1,6 @@
 const fs=require('fs')
 const icons={}
-for(const name of 'book-open bookmark download search arrow-right shield-user square-pen landmark heart-pulse chevron-right files log-in key-round newspaper user-round-cog images file-text menu x arrow-left check printer list bookmark-check users calendar-days languages settings message-square-text folder-open layout-grid'.split(' ')){
+for(const name of 'circle-play globe trending-up book-open bookmark download search arrow-right shield-user square-pen landmark heart-pulse chevron-right files log-in key-round newspaper user-round-cog images file-text menu x arrow-left check printer list bookmark-check users calendar-days languages settings message-square-text folder-open layout-grid'.split(' ')){
  icons[name]=fs.readFileSync(__dirname+'/node_modules/lucide-static/icons/'+name+'.svg','utf8').match(/<svg[\s\S]*<\/svg>/)[0].replace('<svg','<svg aria-hidden="true"')
 }
 const titles={
@@ -50,7 +50,6 @@ for(let [id,s,t] of require('./raw.json')){
  g.body.push([s==='Heading3'||/^[a-z]\. /.test(t)?'h':s==='hinh2'?'caption':s.startsWith('List')?'li':'p',t])
 }
 const published=guides.filter(g=>g.role!==4)
-fs.writeFileSync('data.js','const icons='+JSON.stringify(icons)+',guides='+JSON.stringify(published))
 console.log(published.length)
 
 module.exports={icons,guides:published}
