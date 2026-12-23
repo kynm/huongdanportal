@@ -17,7 +17,7 @@ function content(g){
  const overview=g.steps?'<div class="steps"><h2>Các bước thực hiện</h2><ol>'+g.steps.map(t=>'<li>'+t+'</li>').join('')+'</ol></div>':''
  const heads=g.body.filter(b=>b[0]==='h')
  const jump=heads.length>1?'<div class="jump">'+heads.map(([_,text],i)=>'<button data-index="'+i+'">'+text+'</button>').join('')+'</div>':''
- return overview+jump+g.body.map(([s,t],i)=>{
+ return (g.summary?'<p class="summary">'+escapeHTML(g.summary)+'</p>':'')+overview+jump+g.body.map(([s,t],i)=>{
  const block=/^\|media[^|]+\|$/.test(t)
  if(block)n++
  let html=escapeHTML(t).replace(/\|(media\/image\d+\.(png|jpeg))\|/g,(_,src)=>block?`<button class="picture" aria-label="Phóng to hình ${n}"><img loading="lazy" src="../${src}" alt="${g.body[i+1]?.[0]==='caption'?escapeHTML(g.body[i+1][1]):g.title+' – hình '+n}"></button>`:` <img class="inline" src="../${src}" alt="biểu tượng thao tác"> `)

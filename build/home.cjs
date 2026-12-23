@@ -1,4 +1,5 @@
 const fs=require('node:fs')
+const seo=require('./seo.cjs')
 module.exports=(services,icons)=>{
  const {filename,escapeHTML:e}=require('../guide.js')(icons)
  function menu(items,label,icon,href,css){
@@ -23,9 +24,9 @@ module.exports=(services,icons)=>{
 <html lang="vi">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trung tâm hướng dẫn sử dụng</title>
-<meta name="description" content="Tra cứu hướng dẫn sử dụng theo dịch vụ, tìm bài viết và xem video hướng dẫn từng bước.">
-<link rel="canonical" href="https://huongdansudung.io.vn/">
+${seo.head('','Hướng dẫn sử dụng '+services.map(s=>s.name).join(', ')+' | Tài liệu và video',
+ 'Tra cứu '+rows.length+' bài hướng dẫn sử dụng '+services.map(s=>s.name).join(', ')+'. Xem cách đăng nhập, phân quyền, đăng tin và quản trị cổng thông tin điện tử qua hình ảnh và video.',
+ {'@type':'WebSite',name:'Trung tâm hướng dẫn sử dụng'},'assets/trang-chu.jpg')}
 <link rel="stylesheet" href="home.css">
 <header><div class="wrap">
 <a href="index.html" class="brand">${logo}Hướng dẫn sử dụng</a>

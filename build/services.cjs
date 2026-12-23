@@ -1,5 +1,8 @@
 const {guides}=require('./generate.cjs')
 
+const answers=require('./answers.cjs')
+for(const g of guides)if(answers[g.id])g.summary=answers[g.id]
+
 module.exports=[
  {
   slug:'portal', name:'vnPortal', description:'Cổng thông tin điện tử',

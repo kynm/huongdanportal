@@ -1,14 +1,22 @@
 const fs=require('node:fs')
 const path=require('node:path')
 const assert=require('node:assert/strict')
+const {base}=require('./seo.cjs')
+const urls=[...fs.readFileSync('sitemap.xml','utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1])
+const pending=new Set(urls)
+assert.equal(pending.size,urls.length)
+assert.ok(fs.readFileSync('robots.txt','utf8').includes('Sitemap: '+base+'sitemap.xml'))
+const directory=fs.readFileSync('llms.txt','utf8')
 for(const dir of ['.',...require('./services.cjs').map(s=>s.slug),'videos']){
  const files=fs.readdirSync(dir).filter(f=>f.endsWith('.html'))
  for(const file of files){
   const html=fs.readFileSync(path.join(dir,file),'utf8')
   for(const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
    if(url.startsWith('#'))assert.ok(html.includes('id="'+url.slice(1)+'"'))
-   else if(url!=='https://huongdansudung.io.vn/')assert.ok(fs.existsSync(path.resolve(dir,url)),file+' '+url)
+   else if(url.startsWith(base))assert.ok(urls.includes(url),url)
+   else assert.ok(fs.existsSync(path.resolve(dir,url)),file+' '+url)
   }
+  if(file==='da-luu.html')assert.match(html,/name="robots" content="noindex"/)
   if(dir==='.'&&file!=='index.html'){
    assert.ok(html.includes('location.replace("portal/'+file+'"'))
    continue
@@ -16,7 +24,18 @@ for(const dir of ['.',...require('./services.cjs').map(s=>s.slug),'videos']){
   if(file==='da-luu.html')continue
   assert.match(html,/<h1>[^<]+<\/h1>/)
   assert.match(html,/<meta name="description" content="[^"]+">/)
-  if(file!=='index.html')assert.ok(html.includes('rel="canonical" href="'+file+'"'),file)
+  const url=dir==='.'?base:base+dir+'/'+file
+  const entity=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'][0]
+  assert.ok(html.includes('rel="canonical" href="'+entity.url+'"'))
+  assert.ok(html.includes('property="og:url" content="'+entity.url+'"'))
+  for(const asset of [entity.image,entity.thumbnailUrl,entity.contentUrl].filter(Boolean))
+   assert.ok(asset.startsWith(base)&&fs.existsSync(asset.slice(base.length)),asset)
+  if(dir!=='.'&&file==='index.html')continue
+  assert.equal(entity.url,url)
+  assert.ok(pending.delete(url),url)
+  if(dir!=='.')assert.ok(directory.includes('('+url+')'),url)
  }
  console.log(dir,files.length,'pages OK')
 }
+
+assert.equal(pending.size,0)

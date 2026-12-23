@@ -38,3 +38,9 @@ node build/check-links.cjs
 Đưa các tệp HTML, CSS, JS ở gốc, các thư mục dịch vụ, assets, media, videos và tài liệu tải xuống lên máy chủ tĩnh. Không cần đưa thư mục build lên web. Dùng HTTPS và trỏ tên miền đến máy chủ này.
 
 Kiểm tra giao diện bằng `node build/test.cjs` và `node build/test-services.cjs` với puppeteer-core và biến môi trường CHROME trỏ tới Chrome. Bài kiểm tra thứ hai dựng một dịch vụ mẫu trong thư mục tạm.
+
+## SEO và GEO
+
+Chạy `node build/site.cjs` để tạo lại các trang, sitemap.xml, robots.txt và llms.txt theo tên miền trong CNAME. Triển khai cả ba tệp ở gốc website. Danh mục llms.txt hỗ trợ tra cứu nội dung công khai và không thay thế sitemap.
+
+Các bài vnPortal có danh sách bước hoặc đoạn tóm tắt trong build/answers.cjs theo mã bài. Khi thay video, cập nhật ảnh xem trước assets/<mã video>.jpg và ngày công bố trong build/site.cjs. Ảnh chia sẻ trang chủ là assets/trang-chu.jpg. Chạy `node build/check-links.cjs` trước khi phát hành để kiểm tra liên kết, URL chính, JSON-LD và tài nguyên.
