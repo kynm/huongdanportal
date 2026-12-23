@@ -1,0 +1,18 @@
+const comparisons={300:[17,'Tin đơn mục','Tin đa mục'],1019:[146,'Banner tiếng Việt','Banner tiếng Anh'],1025:[149,'Menu tiếng Việt','Menu tiếng Anh'],1031:[152,'Bài viết tiếng Việt','Bài viết tiếng Anh']}
+const steps={
+235:['Mở trang quản trị của đơn vị tại /Admin/Login.aspx.','Nhập tên đăng nhập, mật khẩu và chọn Đăng nhập.','Kiểm tra các chức năng được cấp trên thanh menu.'],
+241:['Trong Thông tin chung, mở Thông tin người dùng.','Chọn Thêm mới và nhập mật khẩu muốn thay đổi.','Chọn Cập nhật để lưu.'],
+245:['Vào Quản trị → Danh sách người dùng → Thêm mới.','Điền thông tin cá nhân, tên đăng nhập, mật khẩu và email.','Chọn Cập nhật để tạo tài khoản.'],
+257:['Trong Phân quyền, chọn phân quyền theo chức năng hoặc theo module.','Chọn chức năng hoặc người dùng cần phân quyền.','Đánh dấu các quyền cần cấp rồi chọn Cập nhật.'],
+283:['Chọn Thêm mới nút cha hoặc chọn chuyên mục có sẵn rồi thêm nút con.','Điền tên, mô tả và thiết lập trang hiển thị.','Chọn các tùy chọn hiển thị nội dung và phản hồi phù hợp.'],
+378:['Vào Quản trị tin tức, bài viết và chọn Thêm mới.','Nhập tiêu đề, chọn ảnh đại diện, viết tóm tắt và nội dung.','Chọn chuyên mục bên phải, thời gian hiển thị và tùy chọn duyệt theo quyền được cấp.','Chọn Cập nhật để lưu bài viết.'],
+531:['Tạo chủ đề để phân loại ảnh.','Trở về danh sách thư viện ảnh, chọn Thêm mới để tạo bộ sưu tập.','Thêm ảnh vào bộ sưu tập và cấu hình module hiển thị trên trang.'],
+750:['Tạo cơ quan thực hiện và lĩnh vực của thủ tục.','Chọn lĩnh vực và thêm dịch vụ công.','Nhập thông tin thủ tục rồi kiểm tra bằng chức năng tìm kiếm.'],
+833:['Thiết lập phòng ban và thêm người dùng vào từng phòng.','Khai báo ký hiệu, người ký và gắn người ký với tài khoản hệ thống.','Phân quyền gửi nhận và kiểm tra Lịch sử thao tác khi cần.'],
+872:['Tiếp nhận câu hỏi đang chờ xử lý.','Soạn câu trả lời và chuyển sang chờ kiểm duyệt.','Sau khi kiểm duyệt, xuất bản để câu hỏi chuyển sang Đã trả lời.'],
+997:['Mở Quản trị lịch sử thao tác báo cáo và chọn đơn vị y tế.','Chọn loại hoạt động, thời gian và thao tác muốn kiểm tra.','Chọn Thống kê để xem kết quả.']
+}
+for(const id of [969,984]){
+ const type=id===969?'khám bệnh':'điều trị'
+ steps[id]=['Trong Danh sách module, mở Quản trị danh sách '+type+'.','Chọn Thêm mới, nhập thông tin và chọn Cập nhật.','Mở Báo cáo '+type+', chọn khoảng thời gian và xuất Excel hoặc PDF.']
+}

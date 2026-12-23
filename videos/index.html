@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video hướng dẫn Tạo tài khoản và phân quyền | vnPortal</title>
+<meta name="description" content="Video vnPortal dành cho quản trị viên. Tạo tài khoản và phân quyền. Bạn cần tạo tài khoản cho một biên tập viên mới. Trong mục Quản trị, chọn Danh sách người dùng, rồi chọn Thêm mới.">
+<link rel="canonical" href="quan-tri.html">
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.55 "Segoe UI",sans-serif;color:#102e56;background:#f3f7fc;margin:0}
+main{max-width:1100px;margin:auto;padding:24px 4% 60px}
+header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,footer{justify-content:space-between}
+b{font-size:24px}
+a,button{color:#1459ba;text-decoration:none;font-weight:600}
+nav a{padding:8px 14px;border-radius:8px;background:white;border:1px solid #d3dfee}
+nav [aria-current]{background:#1459ba;color:white}
+h1{font-size:clamp(23px,4vw,32px);line-height:1.25;margin:28px 0 14px}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:#102e56}
+footer{margin:15px 0}
+section{background:white;border-radius:12px;padding:0 20px}
+article{padding:16px 0;border-bottom:1px solid #d3dfee}
+button{background:none;border:none;font:inherit;font-weight:650;cursor:pointer;text-align:left;padding:0}
+button:hover,a:hover{text-decoration:underline}
+p{margin:6px 0}
+@media print{nav,header,footer,video{display:none}article{break-inside:avoid}}
+</style>
+<main>
+<header><b>vnPortal</b><a href="../index.html">← Trang hướng dẫn</a></header>
+<h2>Video theo vai trò</h2>
+<nav aria-label="Chọn vai trò"><a href="quan-tri.html" aria-current="page">Quản trị viên</a><a href="bien-tap.html">Biên tập viên</a><a href="chinh-quyen.html">Cán bộ chính quyền</a><a href="nguoi-dan.html">Người dân</a></nav>
+<h1>Tạo tài khoản và phân quyền</h1>
+<video src="quan-tri.mp4" aria-label="Tạo tài khoản và phân quyền" controls playsinline preload="metadata"></video>
+<footer><a id="download" href="quan-tri.mp4" download>Tải video MP4</a><a href="kich-ban.md" download>Tải 4 kịch bản</a></footer>
+<h2>Kịch bản theo từng bước</h2>
+<section><article><button>00:00 – 00:07 · Mở danh sách người dùng</button><p>Bạn cần tạo tài khoản cho một biên tập viên mới. Trong mục Quản trị, chọn Danh sách người dùng, rồi chọn Thêm mới.</p></article>
+<article><button>00:07 – 00:14 · Khai báo tài khoản</button><p>Nhập họ tên, tên đăng nhập, mật khẩu và địa chỉ thư điện tử. Kiểm tra lại thông tin rồi chọn Cập nhật.</p></article>
+<article><button>00:14 – 00:20 · Chọn chức năng</button><p>Mở Phân quyền, chọn Phân quyền sử dụng chức năng. Chọn chức năng mà biên tập viên sẽ sử dụng.</p></article>
+<article><button>00:20 – 00:27 · Cấp quyền theo công việc</button><p>Tìm đúng dòng tài khoản. Nếu người này chỉ soạn tin, hãy chọn quyền xem và cập nhật, để trống quyền duyệt.</p></article>
+<article><button>00:27 – 00:34 · Lưu quyền đã chọn</button><p>Nhấn Cập nhật trên thanh công cụ. Mở lại chức năng vừa chọn và kiểm tra các ô quyền của tài khoản mới.</p></article>
+<article><button>00:34 – 00:43 · Kiểm tra quyền theo mô-đun</button><p>Nếu cần phân quyền quản trị mô-đun, chọn người dùng trước. Đánh dấu quyền cho từng mô-đun rồi nhấn Cập nhật. Chỉ cấp quyền xuất bản khi được giao nhiệm vụ.</p></article></section>
+</main>
+<script>
+const video=document.querySelector('video')
+function redirect(){
+ const link=[...document.querySelectorAll('nav a')].find(a=>a.getAttribute('href')===location.hash.slice(1)+'.html')
+ if(link)location.replace(link.href)
+}
+window.onhashchange=redirect
+redirect()
+document.querySelectorAll('article button').forEach(button=>button.onclick=()=>{
+ const [m,s]=button.textContent.slice(0,5).split(':').map(Number)
+ video.currentTime=m*60+s+0.32
+ video.play()
+ video.scrollIntoView({block:'center'})
+})
+</script>
+</html>

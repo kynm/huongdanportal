@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.zip
+/build/*.png
+/build/video/bin/
+/build/video/piper/
+/build/video/*.onnx*
+/build/video/*.mp4
+/build/video/*.wav
+/build/video/*.png
+/build/video/*.jpg

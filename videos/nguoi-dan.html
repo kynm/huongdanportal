@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video hướng dẫn Gửi câu hỏi đến cơ quan phụ trách | vnPortal</title>
+<meta name="description" content="Video vnPortal dành cho người dân. Gửi câu hỏi đến cơ quan phụ trách. Mở chuyên trang Hỏi đáp. Chọn đơn vị phụ trách và xem danh sách câu hỏi đã trả lời để tìm thông tin bạn cần.">
+<link rel="canonical" href="nguoi-dan.html">
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.55 "Segoe UI",sans-serif;color:#102e56;background:#f3f7fc;margin:0}
+main{max-width:1100px;margin:auto;padding:24px 4% 60px}
+header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,footer{justify-content:space-between}
+b{font-size:24px}
+a,button{color:#1459ba;text-decoration:none;font-weight:600}
+nav a{padding:8px 14px;border-radius:8px;background:white;border:1px solid #d3dfee}
+nav [aria-current]{background:#1459ba;color:white}
+h1{font-size:clamp(23px,4vw,32px);line-height:1.25;margin:28px 0 14px}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:#102e56}
+footer{margin:15px 0}
+section{background:white;border-radius:12px;padding:0 20px}
+article{padding:16px 0;border-bottom:1px solid #d3dfee}
+button{background:none;border:none;font:inherit;font-weight:650;cursor:pointer;text-align:left;padding:0}
+button:hover,a:hover{text-decoration:underline}
+p{margin:6px 0}
+@media print{nav,header,footer,video{display:none}article{break-inside:avoid}}
+</style>
+<main>
+<header><b>vnPortal</b><a href="../index.html">← Trang hướng dẫn</a></header>
+<h2>Video theo vai trò</h2>
+<nav aria-label="Chọn vai trò"><a href="quan-tri.html">Quản trị viên</a><a href="bien-tap.html">Biên tập viên</a><a href="chinh-quyen.html">Cán bộ chính quyền</a><a href="nguoi-dan.html" aria-current="page">Người dân</a></nav>
+<h1>Gửi câu hỏi đến cơ quan phụ trách</h1>
+<video src="nguoi-dan.mp4" aria-label="Gửi câu hỏi đến cơ quan phụ trách" controls playsinline preload="metadata"></video>
+<footer><a id="download" href="nguoi-dan.mp4" download>Tải video MP4</a><a href="kich-ban.md" download>Tải 4 kịch bản</a></footer>
+<h2>Kịch bản theo từng bước</h2>
+<section><article><button>00:00 – 00:08 · Tra cứu trước khi gửi</button><p>Mở chuyên trang Hỏi đáp. Chọn đơn vị phụ trách và xem danh sách câu hỏi đã trả lời để tìm thông tin bạn cần.</p></article>
+<article><button>00:08 – 00:13 · Mở biểu mẫu</button><p>Nếu chưa có câu trả lời phù hợp, chọn nút Gửi câu hỏi ở đầu trang.</p></article>
+<article><button>00:13 – 00:20 · Chọn nơi nhận</button><p>Ở dòng Gửi đến, chọn đúng cơ quan phụ trách. Điền họ tên, địa chỉ và các thông tin liên hệ có dấu sao.</p></article>
+<article><button>00:20 – 00:28 · Viết câu hỏi</button><p>Nhập tiêu đề và nội dung cụ thể. Ví dụ, tôi cần chuẩn bị những giấy tờ nào để đăng ký khai sinh cho con?</p></article>
+<article><button>00:28 – 00:35 · Kiểm tra và gửi</button><p>Nhập mã kiểm tra trên màn hình. Đọc điều kiện tham gia, đánh dấu nếu đồng ý rồi chọn Gửi câu hỏi.</p></article>
+<article><button>00:35 – 00:44 · Xem phản hồi</button><p>Sau khi cơ quan xuất bản câu trả lời, trở lại chuyên trang Hỏi đáp. Chọn đơn vị nhận và tìm tiêu đề câu hỏi của bạn trong danh sách.</p></article></section>
+</main>
+<script>
+const video=document.querySelector('video')
+function redirect(){
+ const link=[...document.querySelectorAll('nav a')].find(a=>a.getAttribute('href')===location.hash.slice(1)+'.html')
+ if(link)location.replace(link.href)
+}
+window.onhashchange=redirect
+redirect()
+document.querySelectorAll('article button').forEach(button=>button.onclick=()=>{
+ const [m,s]=button.textContent.slice(0,5).split(':').map(Number)
+ video.currentTime=m*60+s+0.32
+ video.play()
+ video.scrollIntoView({block:'center'})
+})
+</script>
+</html>

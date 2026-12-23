@@ -1,0 +1,1035 @@
+0  
+1  
+2  
+3  
+4  CỔNG THÔNG TIN ĐIỆN TỬ
+5  vnPortal
+6  TÀI LIỆU HƯỚNG DẪN SỬ DỤNG
+7 Header 
+8 Header 
+9  LỊCH SỬ THAY ĐỔI
+10  
+11 Header 
+12 Header 
+13 Header 
+14 Header 
+15 Header 
+16 Header 
+17 Header 
+18 Header 
+19 Header 
+20  
+21  
+22  MỤC LỤC 
+23  
+24 TOC1 PHẦN I. MỞ ĐẦU9
+25 TOC2 I.Mục đích tài liệu9
+26 TOC2 II.Phạm vi9
+27 TOC2 III.Cách sử dụng9
+28 TOC2 IV.Tài liệu liên quan9
+29 TOC2 V.Giải thích từ ngữ và các chữ viết tắt10
+30 TOC1 PHẦN II. GIỚI THIỆU10
+31 TOC2 I. Đăng nhập hệ thống12
+32 TOC2 II. Đổi mật khẩu12
+33 TOC2 III. Tạo Danh sách người dùng13
+34 TOC2 IV. Phân quyền14
+35 TOC2 V. Cấu hình site16
+36 TOC2 VI. Tùy biến giao diện người dùng17
+37 TOC1 PHẦN III. HỆ THỐNG TIN TỨC19
+38 TOC2 I. Quản trị chuyên mục nội dung19
+39 TOC2 II. Quản trị Banner, Footer24
+40 TOC2 III. Quản trị thông tin phản hồi bài viết26
+41 TOC2 IV. Quản trị tin tức29
+42 TOC2 V. Quản trị liên hệ40
+43 TOC2 VI. Quản trị liên kết website42
+44 TOC2 VII. Quản trị danh sách tin từ cổng thành viên44
+45 TOC1 PHẦN IV. THƯ VIỆN MULTIMEDIA46
+46 TOC2 I. Quản trị thư viện hình ảnh47
+47 TOC2 II. Quản trị thư viện video53
+48 TOC2 III. Quản trị thư viện audio53
+49 TOC1 PHẦN V. TIỆN ÍCH QUẢNG CÁO54
+50 TOC2 I. Quản trị bình chọn54
+51 TOC2 II. Quản trị quảng cáo56
+52 TOC2 III. Quản trị danh sách khách hàng tiêu biểu59
+53 TOC2 IV. Quản trị Hỏi đáp đơn giản60
+54 TOC2 V. Quản trị Biểu mẫu thông tin61
+55 TOC2 VI. Quản trị Lịch công tác62
+56 TOC2 VII. Quản trị nhắn tin SMS64
+57 TOC2 VIII. Quản trị danh sách chứng chỉ năng lực hoạt động của các công ty64
+58 TOC1 PHẦN VI. MODULE CHO KHỐI CHÍNH QUYỀN65
+59 TOC2 I. Quản trị Thủ tục hành chính công 265
+60 TOC2 II. Quản trị Công báo69
+61 TOC2 III. Quản trị Văn bản điều hành72
+62 TOC2 IV. Quản trị Module gửi nhận văn bản nội bộ76
+63 TOC2 V. Module Chuyên trang Hỏi đáp79
+64 TOC2 VI. Module Lấy ý kiến dự thảo văn bản82
+65 TOC2 VII. Module Đối thoại trực tuyến86
+66 TOC2 VIII. Module Tra cứu giá đất88
+67 TOC1 PHẦN VII. MODULE CHO Y TẾ95
+68 TOC2 I. Module báo cáo khám bệnh95
+69 TOC2 II. Module báo cáo điều trị98
+70 TOC2 III. Module quản trị lịch sử thao tác báo cáo100
+71 TOC1 PHẦN VIII. THIẾT LẬP ĐA NGÔN NGỮ101
+72 TOC2 I. Thiết lập ngôn ngữ101
+73 TOC2 II. Đa ngôn ngữ module Quản trị Banner102
+74 TOC2 III. Đa ngôn ngữ module Quản trị Chuyên mục103
+75 TOC2 IX. Đa ngôn ngữ module Quản trị tin tức103
+76 TOC2 V. Đa ngôn ngữ module Quảng cáo105
+77  
+78  DANH MỤC HÌNH MINH HỌA
+79 TOC1 Hình 1.Hình ảnh một số Module hệ thống cung cấp11
+80 TOC1 Hình 2.Hình ảnh đăng nhập hệ thống12
+81 TOC1 Hình 3.Hình ảnh đổi mật khẩu người dùng13
+82 TOC1 Hình 4.Hình ảnh quản trị danh sách người dùng14
+83 TOC1 Hình 5.Hình ảnh phân quyền người dùng15
+84 TOC1 Hình 6.Hình ảnh phân quyền quản trị module16
+85 TOC1 Hình 7.Hình ảnh cấu hình site17
+86 TOC1 Hình 8.Quản trị - Kéo thả module18
+87 TOC1 Hình 9.Giao diện tùy biến module người dùng19
+88 TOC1 Hình 10.Quản trị chuyên mục nội dung19
+89 TOC1 Hình 11.Hình  ảnh menu hiển thị chuyên mục nội dung20
+90 TOC1 Hình 12.Hình ảnh tin đơn mục21
+91 TOC1 Hình 13.Hình ảnh tin đa mục21
+92 TOC1 Hình 14.Kéo thả menu ngang vào trang23
+93 TOC1 Hình 15.Hiển thị menu ngang trên trang23
+94 TOC1 Hình 16.Hình ảnh Module quản trị banner, footer24
+95 TOC1 Hình 17.Hình ảnh màn hình soạn thảo banner (footer)24
+96 TOC1 Hình 18.Module banner hiển thị trên trang26
+97 TOC1 Hình 19.Module Footer hiển thị trên trang26
+98 TOC1 Hình 20.Cấu hình hiển thị tin phản hồi27
+99 TOC1 Hình 21.Hình ảnh module “Quản trị thông tin phản hồi bài viết”27
+100 TOC1 Hình 22.Màn hình hiển thị duyệt tin phản hồi28
+101 TOC1 Hình 23.Hình ảnh chức năng phản hồi bài viết29
+102 TOC1 Hình 24.Hình ảnh module quản trị tin tức bài viết29
+103 TOC1 Hình 25.Màn hình soạn thảo bài viết30
+104 TOC1 Hình 26.Hình ảnh trình quản lý ảnh31
+105 TOC1 Hình 27.Hình ảnh Upload ảnh32
+106 TOC1 Hình 28.Module Slider tin tức hiển thị trên trang34
+107 TOC1 Hình 29.Cấu hình module slider tin tức35
+108 TOC1 Hình 30.Module Tin mới hiển thị trên trang36
+109 TOC1 Hình 31.Cấu hình module tin mới37
+110 TOC1 Hình 32.Module Tin tức dạng tab hiển thị trên trang38
+111 TOC1 Hình 33.Cấu hình module tin tức dạng tab39
+112 TOC1 Hình 34.Hình ảnh module quản trị liên hệ40
+113 TOC1 Hình 35.Hình ảnh module liên hệ41
+114 TOC1 Hình 36.Hình ảnh cửa sổ “Chi tiết thông tin liên hệ”42
+115 TOC1 Hình 37.Hình ảnh module “Quản trị liên kết website”43
+116 TOC1 Hình 38.Hình ảnh thêm mới liên kết website43
+117 TOC1 Hình 39.Hình ảnh Quản trị danh sách tin từ cổng thành viên44
+118 TOC1 Hình 40.Module Tin tức từ cổng thành viên hiển thị trên trang45
+119 TOC1 Hình 41.Cấu hình module tin tức từ cổng thành viên46
+120 TOC1 Hình 42.Module quản trị thư viện hình ảnh47
+121 TOC1 Hình 43.Quản trị chủ đề thư viện ảnh47
+122 TOC1 Hình 44.Kết quả thêm mới các chủ đề49
+123 TOC1 Hình 45.Tạo bộ sưu tập hình ảnh49
+124 TOC1 Hình 46.Kết quả tìm kiếm bộ sưu tập50
+125 TOC1 Hình 47.Module Danh sách thư viện ảnh và thư viện ảnh51
+126 TOC1 Hình 48.Cấu hình module danh sách thư viện ảnh52
+127 TOC1 Hình 49.Cấu hình thư viện ảnh53
+128 TOC1 Hình 50.Hình ảnh module quản trị thư viện Video53
+129 TOC1 Hình 51.Hình ảnh thư viện module quản trị thư viện Audio54
+130 TOC1 Hình 52.Hình ảnh module quản trị bình chọn54
+131 TOC1 Hình 53.Hình ảnh cửa sổ soạn thảo nội dung cuộc bình chọn54
+132 TOC1 Hình 54.Cấu hình module bình chọn56
+133 TOC1 Hình 55.Hình ảnh module Quản trị quảng cáo56
+134 TOC1 Hình 56.Hình ảnh cửa sổ soạn thảo thông tin quảng cáo57
+135 TOC1 Hình 57.Hình ảnh cửa sổ cấu hình thông tin quảng cáo58
+136 TOC1 Hình 58.Hình ảnh Module quản trị khách hàng tiêu biểu59
+137 TOC1 Hình 59.Hình ảnh Module quản trị danh mục câu hỏi60
+138 TOC1 Hình 60.Hình ảnh Module quản trị danh sách câu hỏi60
+139 TOC1 Hình 61.Hình ảnh Module hiển thị Hỏi đáp61
+140 TOC1 Hình 62.Hình ảnh Module quản trị biểu mẫu thông tin62
+141 TOC1 Hình 63.Hình ảnh Module quản trị phòng ban63
+142 TOC1 Hình 64.Hình ảnh Module thêm lịch công tác lãnh đạo63
+143 TOC1 Hình 65.Hình ảnh Module thêm lịch công tác phòng ban63
+144 TOC1 Hình 66.Hình ảnh Module hiển thị lịch công tác64
+145 TOC1 Hình 67.Hình ảnh Module thêm mới cơ quan hành chính công66
+146 TOC1 Hình 68.Hình ảnh Module thêm mới dịch vụ công68
+147 TOC1 Hình 69.Hình ảnh Module hiện thị tìm kiếm thủ tục công68
+148 TOC1 Hình 70.Hình ảnh Module thủ tục hành chính công69
+149 TOC1 Hình 71.Hình ảnh Module quản trị Công báo69
+150 TOC1 Hình 72.Hình ảnh Module quản trị Thêm mới Công báo70
+151 TOC1 Hình 73.Hình ảnh Module tìm kiếm Công báo71
+152 TOC1 Hình 74.Hình ảnh Module hiển thị Công báo72
+153 TOC1 Hình 75.Hình ảnh Module quản trị văn bản điều hành73
+154 TOC1 Hình 76.Hình ảnh Module Thêm mới văn bản điều hành73
+155 TOC1 Hình 77.Hình ảnh Module hiển thị văn bản điều hành75
+156 TOC1 Hình 78.Hình ảnh quản trị phòng ban đơn vị76
+157 TOC1 Hình 79.Hình ảnh Thêm thành viên vào phòng ban77
+158 TOC1 Hình 80.Hình ảnh Thêm mới chủ đề văn bản78
+159 TOC1 Hình 81.Hình ảnh Module hiển thị Gửi nhận văn bản nội bộ79
+160 TOC1 Hình 82.Hình ảnh Module Chuyên trang Hỏi đáp80
+161 TOC1 Hình 83.Hình ảnh Module Gửi câu hỏi81
+162 TOC1 Hình 84.Hình ảnh Module Quản trị hỏi đáp82
+163 TOC1 Hình 85.Hình ảnh Module hiển thị Lấy ý kiến dự thảo văn bản83
+164 TOC1 Hình 86.Hình ảnh Module Gửi góp ý dự thảo văn bản84
+165 TOC1 Hình 87.Hình ảnh Module Quản trị văn bản lấy ý kiến góp ý85
+166 TOC1 Hình 88.Hình ảnh Module Thêm mới văn bản lấy ý kiến góp ý85
+167 TOC1 Hình 89.Hình ảnh Module Đối thoại trực tuyến86
+168 TOC1 Hình 90.Hình ảnh Module Quản trị đối ngoại87
+169 TOC1 Hình 91.Hình ảnh Module Thêm mới Đối thoại trực tuyến88
+170 TOC1 Hình 92.Hình ảnh Module Tra cứu giá đất89
+171 TOC1 Hình 93.Hình ảnh Module Quản trị Tra cứu giá đất89
+172 TOC1 Hình 94.Hình ảnh Module Quản trị danh sách dư địa chính90
+173 TOC1 Hình 95.Hình ảnh Module Quản trị giá đất91
+174 TOC1 Hình 96.Hình ảnh Module thêm mới giá đất91
+175 TOC1 Hình 97.Hình ảnh Module Quản trị Tạo bản sao giá đất theo năm92
+176 TOC1 Hình 98.Hình ảnh Module Quản trị Chuyển đổi dư địa hành chính93
+177 TOC1 Hình 99.Hình ảnh Module Tìm kiếm giá đất93
+178 TOC1 Hình 100.Hình ảnh Module hiển thị giá đất94
+179 TOC1 Hình 101.Hình ảnh Module Tìm giá đất theo Địa dư hành chính95
+180 TOC1 Hình 102.Hình ảnh Module Quản trị Báo cáo Y tế96
+181 TOC1 Hình 103.Hình ảnh Module Thêm mới hoạt động khám chữa bệnh96
+182 TOC1 Hình 104.Hình ảnh Module Quản trị Báo cáo khám chữa bệnh98
+183 TOC1 Hình 105.Hình ảnh Module Thêm mới hoạt động điều trị99
+184 TOC1 Hình 106.Hình ảnh Module Báo cáo hoạt động điều trị100
+185 TOC1 Hình 107.Hình ảnh Module quản trị lịch sử thao tác báo cáo100
+186 TOC1 Hình 108.Thiết lập ngôn ngữ101
+187 TOC1 Hình 109.Hình ảnh ngôn ngữ sau khi được thiết lập102
+188 TOC1 Hình 110.Cửa sổ đa ngôn ngữ module Banner102
+189 TOC1 Hình 111.Banner ngôn ngữ Tiếng việt102
+190 TOC1 Hình 112.Banner ngôn ngữ Tiếng anh102
+191 TOC1 Hình 113.Đa ngôn ngữ module Quản trị chuyên mục103
+192 TOC1 Hình 114.Menu ngôn ngữ Tiếng Việt103
+193 TOC1 Hình 115.Menu ngôn ngữ Tiếng Anh103
+194 TOC1 Hình 116.Cửa sổ soạn thảo đa ngôn ngữ104
+195 TOC1 Hình 117.Bài viết ngôn ngữ Tiếng Việt104
+196 TOC1 Hình 118.Bài viết ngôn ngữ Tiếng Anh105
+197  
+198 Style1 PHẦN I. MỞ ĐẦU
+199 Style2 Mục đích tài liệu
+200  Tài liệu nhằm nêu rõ các chức năng và quy trình sử dụng của hệ thống. Hướng dẫn sử dụng hệ thống theo từng vai trò một cách chi tiết, rõ ràng, đầy đủ.
+201 Style2 Phạm vi
+202  Tài liệu này dành cho quản trị viên để có thể sử dụng.
+203 Style2 Cách sử dụng
+204 ListParagraph Đọc tài liệu từ trên xuống dưới để thấy tài liệu gồm có 9 phần chính: 
+205 ListParagraph Giới thiệu
+206 ListParagraph Module hệ thống tin tức
+207 ListParagraph Module thư viện multimedia
+208 ListParagraph Module tiện ích quảng cáo
+209 ListParagraph Module cho khối chính quyền
+210 ListParagraph Module cho giáo dục
+211 ListParagraph Module cho Y tế
+212 ListParagraph Module cho sản phẩm hàng hóa
+213 ListParagraph Thiết lập đa ngôn ngữ
+214 ListParagraph 
+215 Style2 Tài liệu liên quan
+216 Style2 Giải thích từ ngữ và các chữ viết tắt
+217 Style1 
+218 Style1 PHẦN II. GIỚI THIỆU
+219  Bất kỳ một hệ thống cổng thông tin điện tử nào cũng cần có một Content Management System (CMS). CMS hay hệ quản trị nội dung là một chương trình để tổ chức và tạo ra môi trường tương tác thuận lợi nhằm mục đích xây dựng hệ thống tài liệu và các loại nội dung khác một cách thống nhất. Một hệ quản trị nội dung web là công cụ quản trị cho phép người dùng ít kiến thức về ngôn ngữ lập trình có thể dễ dàng tạo ra và quản lý nội dung của một trang web.
+220  Một số CMS tiêu biểu:
+221 ListParagraph1 DotnetNuke(ASP.Net +VB/C#)
+222 ListParagraph1 Joomla/Mambo (PHP)
+223 ListParagraph1 Kentico-CMS (ASP.Net +VB/C#)
+224  Một số đặc điểm cơ bản của CMS:
+225 ListParagraph1 Phê duyệt việc tạo hay thay đổi nội dung trực tuyến.
+226 ListParagraph1 Chế độ soạn thảo.
+227 ListParagraph1 Quản lý người dùng.
+228 ListParagraph1 Tìm kiếm và lập chỉ mục.
+229 ListParagraph1 Lưu trữ.
+230 ListParagraph1 Tùy biến giao diện.
+231 ListParagraph1 Quản lý tin tức, hàng hóa, hình ảnh, liên kết…
+232  Dưới đây là một số module quản trị mà hệ thống cung cấp:
+233  
+234 hinh2 Hình ảnh một số Module hệ thống cung cấp
+235 Style2 I. Đăng nhập hệ thống
+236  Vào địa chỉ http://Tên miền/Admin/Login.aspx. Mỗi đơn vị sẽ được cung cấp một địa chỉ website để đăng nhập. Nhập tài khoản, mật khẩu để đăng nhập vào hệ thống.
+237  Nếu đăng nhập thành công thì hệ thống sẽ khởi tạo quyền hạn cho người dùng trên thực đơn menu, người dùng có thể thực hiện được các chức năng được cho phép.
+238  Nếu đăng nhập không thành công thì hệ thống sẽ thông báo lỗi “Tài khoản đăng nhập không hợp lệ”. Khi đó người dùng hãy kiểm tra lại tên đăng nhập, mật khẩu và kiểm tra kết nối mạng.
+239  Nhập tài khoản, mật khẩu sau đó nhấp Đăng nhập. Giới hạn 5 lần đăng nhập sai sẽ khóa 10 phútNhập tài khoản, mật khẩu sau đó nhấp Đăng nhập. Giới hạn 5 lần đăng nhập sai sẽ khóa 10 phút
+240 hinh2 Hình ảnh đăng nhập hệ thống
+241 Style2 II. Đổi mật khẩu
+242  Để thay đổi mật khẩu mặc định ban đầu của nhà cung cấp nhằm mục đích bảo mật tài khoản, từ màn hình Thông tin chung chọn mục “Thông tin người dùng”, sau khi hiển thị màn hình Quản trị thông tin người dùng, lựa chọn “Thêm mới” để đổi mật khẩu sau đó lựa chọn “Cập nhật” để lưu lại mật khẩu muốn thay đổi.
+243  
+244 hinh2 Hình ảnh đổi mật khẩu người dùng
+245 Style2 III. Tạo Danh sách người dùng
+246  Thêm mới:  Để tạo mới một người dùng, từ màn hình Quản trị chọn mục “Danh sách người dùng”, sau khi hiển thị màn hình Quản trị người sử dụng, lựa chọn “Thêm mới” để thêm mới người sử dụng:
+247 ListParagraph Họ tên: nhập họ tên người sử dụng.
+248 ListParagraph Tên đăng nhập: nhập tên đăng nhập vào hệ thống.
+249 ListParagraph Mật khẩu: nhập mật khẩu để đăng nhập hệ thống.
+250 ListParagraph Email: nhập email của người sử dụng.
+251 ListParagraph Điện thoại, ngày sinh, địa chỉ:  Nhập các thông tin người dùng mới.
+252 ListParagraph Lựa chọn “Cập nhật” để thêm người dùng mới.
+253  Sửa: Chọn người dùng muốn sửa và lựa chọn “Sửa”  Tiến hành sửa thông tin người dùng và lựa chọn “Cập nhật” để cập nhật thông tin đã sửa.
+254  Xóa: Chọn người dùng muốn xóa và lựa chọn “Xóa”.
+255  
+256 hinh2 Hình ảnh quản trị danh sách người dùng
+257 Style2 IV. Phân quyền
+258  a. Phân quyền sử dụng chức năng
+259  Để phân quyền sử dụng chức năng cho người dùng, từ màn hình Phân quyền chọn mục “Phân quyền sử dụng chức năng”, sau khi hiển thị màn hình Phân quyền sử dụng chức năng, chọn chức năng để phần quyền sau đó tích chọn quyền (xem, cập nhật, duyệt) để phân cho các tài khoản người dùng, cuối cùng chọn “Cập nhật” để lưu lại các phân quyền:
+260  
+261 hinh2 Hình ảnh phân quyền người dùng
+262  b. Phân quyền sử dụng module
+263  Để phân quyền sử dụng chức năng cho người dùng, từ màn hình Phân quyền chọn mục “Phân quyền quản trị module”, sau khi hiển thị màn hình Phân quyền quản trị module, chọn người dùng được phân quyền sau đó tích chọn quyền (xem, cập nhật, duyệt, xuất bản) để phân cho tài khoản đã chọn, cuối cùng chọn “Cập nhật” để lưu lại các phân quyền:
+264  
+265 hinh2 Hình ảnh phân quyền quản trị module
+266  
+267 Style2 V. Cấu hình site
+268  Người quản trị có thể thay đổi thông tin website bằng cách từ màn hình Quản trị chọn mục Cấu hình site, trên màn hình cấu hình website, chọn nút “Sửa”  hiển thị màn hình Chi tiết site. Tiến hành sửa thông tin website  chọn nút “Cập nhật” để lưu lại thông tin đã sửa.
+269  
+270 hinh2 Hình ảnh cấu hình site
+271 Style2 VI. Tùy biến giao diện người dùng
+272  Từ trang quản trị người dùng chọn Phân quyền trên menu sau đó chọn menu con Kéo thả module để chuyển qua chế độ tùy biến giao diện người dùng.
+273  
+274 hinh2 Quản trị - Kéo thả module
+275  Sau khi được điều hướng qua trang tùy biến giao diện người quản trị có thể kéo thả các module vào các phân vùng. Một module sau khi được kéo thả sẽ được phép sử dụng 3 chức năng sau:
+276 ListParagraph Cấu hình module: Cho phép người quản trị cấu hình thay đổi nội dung trên module.
+277 ListParagraph Cấu hình theme: Cho phép người quản trị thay đổi giao diện theo các mẫu đã dựng.
+278 ListParagraph Xóa module: Cho phép người dùng xóa module đã kéo thả.
+279  
+280 hinh2 Giao diện tùy biến module người dùng
+281  
+282 Style1 PHẦN III. HỆ THỐNG TIN TỨC
+283 Style2 I. Quản trị chuyên mục nội dung
+284  
+285 hinh2 Quản trị chuyên mục nội dung
+286  Để thuận tiện cho quản lý nội dung tin tức, bài viết chúng ta thường tạo ra các nhóm chuyên mục nội dung nhằm mục đích phân loại, tìm kiếm, chỉnh sửa. Ngoài ra việc tạo các nhóm chuyên mục này còn là cơ sở để tạo ra nội dung cho các thành phần hiển thị như menu ngang, menu dọc.
+287  
+288 hinh2 Hình  ảnh menu hiển thị chuyên mục nội dung
+289 Heading3 a. Quản trị chuyên mục
+290  Người quản trị “Thêm mới nút cha” nếu muốn tạo thêm một chuyên mục con cho chuyên mục đã có ta chọn chuyên mục cần thêm và chọn nút lệnh “Thêm nút con”.
+291  Một chuyên mục bao gồm các thành phần sau:
+292 ListParagraph1 Tên danh mục: Tên của chuyên mục đồng thời là tên hiển thị trên menu.
+293 ListParagraph1 Mô tả: Thông tin mô tả về chuyên mục.
+294 ListParagraph1 URL: Liên kết chuyên mục đến nội dung các tin tức, bài viết theo địa chỉ liên kết mà cung cấp, ví dụ như http://dantri.com. (nếu để trống URL, chuyên mục sẽ liên kết đến trang được thiết lập tại trường thông tin Trang hiển thị).
+295 ListParagraph1 SEO: Thông tin từ khóa sẽ xuất hiện trên thanh công cụ của trình duyệt.
+296 ListParagraph1 Ảnh đại diện: muốn Icon hiển thị phía trước chuyên mục cần click vào tiêu đề “Ảnh đại diện.” cửa sổ quản lý ảnh sẽ cho chọn ảnh đại diện (tham khảo cách up load ảnh ở dưới).
+297 ListParagraph1 Tùy chọn “Kiểu trang”: Có hai loại “Kiểu trang đa mục”  và “Kiểu trang đơn mục” trang hiển thị nội dung từ liên kết của chuyên mục sẽ hiển thị theo kiểu nhiều tin bài hay một tin bài.
+298 ListParagraph1 Trang hiển thị: Thông tin trang liên kết của chuyên mục khi được click, cụ thể như trên menu ngang, menu dọc, tab tin tức, … .
+299 ListParagraph1 Trang chi tiết: Thông tin trang liên kết của bài viết có trong chuyên mục đó.
+300 ListParagraph1 
+301 ListParagraph1 Tùy chọn “Hiển thị nội dung”: Nếu không chọn tùy chọn này thì chuyên mục sẽ không tạo liên kết đến trang nội dung.
+302 ListParagraph1 Tùy chọn “Hiển thị trên cửa sổ mới”: Hiển thị nội dung bài, bài viết trên cửa sổ mới.
+303 ListParagraph1 Tùy chọn “Hiển thị trên menu ngang”: Cho phép chuyên mục hiển thị trên module menu ngang. Bên cạnh tùy chọn là thứ tự hiển thị của chuyên mục nếu không nhập mặc định thứ tự hiển thị sẽ theo thứ tự tạo.
+304 ListParagraph1 Tùy chọn “Hiển thị trên menu dọc”: Tương tự tùy chọn “Hiển thị trên menu ngang”.
+305 ListParagraph1 Tùy chọn “Hiển thị dạng dialog”: Nội dung bài viết sẽ hiển thị trên một hộp thoại có thể thiêt lập chiều dài, rộng hộp thoại này theo ý muốn.
+306 ListParagraph1 Tùy chọn “Nhóm chuyên mục con”: Nếu chọn tùy chọn này thì tất cả các tin bài của các chuyên mục con của chuyên mục này cũng được hiển thị.
+307 ListParagraph1 Tùy chọn “Hiển thị tin phản hồi”: Cho phép hiển thị các tin phản hồi của chuyên mục.
+308 Heading3 b. Sửa thông tin của chuyên mục
+309  Để thay đổi thông tin của chuyên mục chọn chuyên mục cần sửa trên cây thư mục bên trái, thông tin của chuyên mục sẽ hiển thị, chọn nút lệnh “Sửa” để bắt đầu quá trình thay đổi thông tin. 
+310  Để hoàn tất quá trình này chọn nút lệnh “Cập nhật” nếu không muốn thay đổi và dừng quá trình sửa chọn nút lệnh “Hủy”.
+311 Heading3 c. Xóa chuyên mục
+312  Một chuyên mục có thể cấu hình để ẩn đi tuy nhiên nếu chuyên mục không cần thiết nữa có thể xóa bỏ chuyên mục bằng các chọn chuyên mục trên cây thư mục bên trái và nhấn nút lệnh “Xóa”.
+313  d. Kéo module Menu vào trang
+314  Khi đăng nhập với tài khoản admin, người quản trị mới có quyền kéo thả các module vào trang. Trước khi kéo module, Người quản trị phải kéo các Layout được hiểu là khung hiển thị, mỗi layout có thể được chia thành nhiều phân vùng hiển thị được gọi là Zone.
+315  Chỉ khi kéo layout có các phân vùng zone thì mới có thể kéo và thả module hiển thị vào phân vùng đó.
+316  Khi layout được kéo vào trang, người quản trị kéo module Menu ngang vào phân vùng cần kéo sẽ xuất hiện khung trắng viền vàng như hình dưới:
+317  
+318  
+319 hinh2 Kéo thả menu ngang vào trang
+320  
+321  Sau khi module kéo vào trang sẽ hiển thị như khung được viền đỏ như hình dưới:
+322  
+323  
+324 hinh2 Hiển thị menu ngang trên trang
+325  
+326  Muốn xóa module hiển thị, người quản trị kích vào nút có biểu tượng  để hoàn thành thao tác xóa module
+327 Style2 II. Quản trị Banner, Footer
+328  
+329 hinh2 Hình ảnh Module quản trị banner, footer
+330 Heading3 a. Tạo một Banner / Footer
+331  Để tạo một banner (footer) chọn nút lệnh ‘Thêm mới”, hộp thoại soạn thảo xuất hiện như hình dưới đây:
+332  
+333 hinh2 Hình ảnh màn hình soạn thảo banner (footer)
+334 ListParagraph1 Loại banner: Có hai lựa chọn Banner và Footer tùy theo mục đích của người dùng.
+335 ListParagraph1 Tùy chọn “Mặc định”: sẽ có rất nhiều banner vì vậy cần có một banner hiển thị mặc định.
+336 ListParagraph1 Tùy chọn “Duyệt hiển thị”: Chỉ các banner đã duyệt hiển thị mới được phép hiển thị.
+337 ListParagraph1 “Ngày bắt đầu” và “ngày kết thúc”: có nhiều banner để thay đổi ngoài banner mặc định, muốn hệ thống tự động thay đổi banner theo kịch bản dựng sẵn cho các ngày lễ, dịp khai trương, khuyến mại… chỉ cần đặt ngày bắt đầu và ngày kết thúc khi đến ngày thiết lập hệ thống sẽ tự thay đổi từ banner mặc định sang banner mà đã thiết lập.
+338 ListParagraph1 Tiêu đề: Mỗi banner cần có 1 cái tên lên cần phải nhập tiêu đề cho nó.
+339 ListParagraph1 Nội dung: Đây là phần quan trọng nhất của banner. Trong khung soạn thảo có 2 chế độ soạn thảo là Design và HTML. Nếu không biết nhiều về HTML có thể soạn thảo banner như một tài liệu văn bản. Còn ngược lại có thể soạn thảo một tài liệu HTML để tạo ra banner.
+340 ListParagraph1 Nút lệnh “Lưu lại” và “Hủy bỏ”: Khi hoàn tất công việc soạn thảo banner lưu lại thông tin bằng nút lệnh “Lưu lại” nếu không lưu  chọn nút lệnh “Hủy bỏ”.
+341 Heading3 b. Sửa nội dung Banner (Footer)
+342  Chọn banner cần sửa chọn nút lệnh “Sửa” có biểu tượng , màn hình soạn thảo banner sẽ xuất hiện cho phép  thay đổi banner theo ý muốn.
+343  Để lưu lại các thông tin sau khi chỉnh sửa, từ màn hình soạn thảo banner chọn nút lệnh “Lưu lại” để hoàn thành thao tác sửa thông tin banner.
+344 Heading3 c. Xóa Banner (Footer)
+345  Để xóa banner, từ màn hình danh sách banner, người dùng chọn banner cần xóa sau đó chọn nút lệnh “Xóa” có biểu tượng  để xóa banner.
+346 Heading3 d. Kéo module Banner, Footer hiển thị ra ngoài trang chủ
+347  Thao tác kéo thả như kéo thả module Menu, sau khi kéo module Banner, Footer sẽ hiển thị như hình sau:
+348  
+349 hinh2 Module banner hiển thị trên trang
+350  
+351 hinh2 Module Footer hiển thị trên trang
+352 Style2 III. Quản trị thông tin phản hồi bài viết
+353  Muốn cho người dùng phản hồi ý kiến vào các bài viết của chuyên mục, đầu tiền từ màn hình Quản trị chuyên mục/ Sửa chuyên mục người dùng tích chọn vào nút ô Hiển thị tin phản hồi như hình dưới:
+354  
+355 hinh2 Cấu hình hiển thị tin phản hồi
+356  Để dễ dàng quản lý, tìm kiếm các thông tin phản hồi này hệ thống cung cấp module “Quản lý thông tin phản hồi bài viết”
+357  
+358 hinh2 Hình ảnh module “Quản trị thông tin phản hồi bài viết”
+359  Ở hình trên có thể thấy danh sách các tin phản hồi bài viết. Một tin phản hồi bài viết bao gồm:
+360 ListParagraph1 Thông tin Người gửi: Tên, bí danh, nick name… của người gửi phản hồi.
+361 ListParagraph1 Tiêu đề: Tiêu đề tin phản hồi mặc định sẽ lấy bằng tiêu đề bài viết được phản hồi.
+362 ListParagraph1 Ngày tạo: Thời điểm gửi thông tin phản hồi.
+363 ListParagraph1 Chuyên mục: Thông tin chuyên mục bài viết phản hồi.
+364 ListParagraph1 “Thích” và “Không thích”: Đánh giá của các độc giả về thông tin phản hồi.
+365 ListParagraph1 Tìm kiếm: Sau khi nhận được thông tin phản hồi bài viết công việc của sẽ là duyệt các tin phản hồi này. Để tìm kiếm tin phản hồi có thể tìm kiếm theo tên người gửi hoặc theo thời gian sau đó chọn nút lệnh “Tìm kiếm” sẽ nhận được kết quả tìm kiếm. Để quay về trạng thái ban đầu trước khi thực hiện tìm kiếm, sử dụng nút lệnh “Bỏ tìm kiếm”.
+366 ListParagraph1 Nạp lại: Trong quá trình làm việc các tin phản hồi bài viết vẫn liên tục được cập nhật, vì vậy cần thực hiện nút lệnh này để nhận được thông tin mới nhất.
+367 ListParagraph1 Duyệt thông tin phản hồi: Vì thông tin phản hồi bài viết có thể mang các thông tin nhạy cảm, sai quy định của pháp luật lên người quản trị phải duyệt hiển thị đối với các thông tin phản hồi này. 
+368  Để duyệt hiện thị một tin phản hồi chọn nút lệnh  cửa sổ duyệt tin hiện lên như hình sau:
+369  
+370 hinh2 Màn hình hiển thị duyệt tin phản hồi
+371  Nếu cho phép tin này được hiển thị, chọn “Duyệt hiển thị”
+372  Để lưu thông tin đã duyệt chọn nút lệnh “Lưu lại”,  ngược lại chọn nút lệnh “Hủy bỏ”.
+373  Để xóa một tin phản hồi bài viết, chọn nút lệnh có biểu tượng .
+374  b. Kéo Module Phản hồi bài viết vào trang hiển thị chi tiết
+375  Các bài viết báo điện tử thường cho phép đọc phản hồi thông tin, bình luận dưới mỗi bài viết.
+376  
+377 hinh2 Hình ảnh chức năng phản hồi bài viết
+378 Style2 IV. Quản trị tin tức
+379  Tin tức bài viết là phần quan trọng nhất của một website tin tức, báo điện tử, Module quản trị tin tức, bài viết hỗ trợ người dùng soạn thảo nội dung, quản lý bài viết một cách dễ dàng.
+380  
+381 hinh2 Hình ảnh module quản trị tin tức bài viết
+382 Heading3 Soạn thảo một bài viết
+383  Để bắt đầu công việc soạn thảo một tin tức bài viết mới, người dùng chọn nút lệnh  “Thêm mới”.
+384  Cửa sổ soạn thảo bài viết sẽ hiện lên như hình bên dưới:
+385  
+386 hinh2 Màn hình soạn thảo bài viết
+387  Các thông tin trên cửa sổ này bao gồm:
+388 ListParagraph1 Tiêu đề: Tiêu đề bài viết
+389 ListParagraph1 Ảnh đại diện: Là ảnh đại diện cho một bài viết. Muốn chọn một bức ảnh làm đại diện thực hiện các bước sau:
+390 ListParagraph1 Click đường link Ảnh đại diện để mở cửa sổ quản lý tài nguyên. Trên menu bar của trình quản lý tài nguyên cung cấp cho các nút lệnh: 
+391 ListParagraph1 
+392 ListParagraph1 Để upload một ảnh mới người dùng chọn thư mục cần upload trên cây thư mục và chọn nút lệnh , từ cửa sổ Thêm tệp tin mới người dùng chọn lệnh Chọn tệp tin để chọn ảnh trên máy tính. Mỗi một nút lệnh Chọn tệp tin cho phép  upload  1 ảnh, mặc định chỉ có 1 nút Chọn tệp tin  nếu  muốn thêm nút  Click nút lệnh Thêm tệp tin để bổ sung thêm, hoàn tất công việc upload ảnh sau khi đã chọn bằng nút lệnh Tải lên.
+393 ListParagraph1  Sau khi đã có ảnh sau khi upload bây giờ công việc của người dùng là chọn một bức ảnh phù hợp để làm ảnh đại diện sau đó chọn nút lệnh “Thêm” để lưu lại đương dẫn ảnh.
+394  
+395 hinh2 Hình ảnh trình quản lý ảnh
+396  
+397 hinh2 Hình ảnh Upload ảnh
+398 ListParagraph1 Nội dung tóm tắt: Thông tin tóm tắt sơ lược của bài viết
+399 ListParagraph1 Cấu hình hiển thị:
+400 ListParagraph1 Tin mới: Cho phép tin sẽ hiển thị trong phần tin mới
+401 ListParagraph1 Tin nổi bật: Cho phép tin hiển thị trong phần tin nổi bật
+402 ListParagraph1 Hiển thị từ ngày - đến ngày: Tin sẽ hiển thị trong khoảng thời gian người dùng chọn
+403 ListParagraph1 Hiển thị trên cửa sổ mới: Tin tức sẽ hiển thị tại cửa sổ với chiều rộng và chiều cao do người dùng thiết lập
+404 ListParagraph1 Tin nội bộ: Chỉ hiển thị trong nội bộ (đối với website doanh nghiệp)
+405 ListParagraph1 Duyệt hiển thị: Cho phép tin hiển thị hay không
+406 ListParagraph1 Nội dung bài viết: Đây là phần soạn thảo nội dung của bài viết có soạn thảo văn bản, chèn hình ảnh hay video cho bài viết thêm phong phú.
+407 ListParagraph1 Chuyên mục: Các bài viết sẽ được phân loại theo chuyên mục vì vậy cần phải chọn chuyên mục cho mỗi bài viết ở cây thư mục bên phải.
+408 ListParagraph1 Nút lệnh “Cập nhật” để lưu lại thông tin bài viết nếu không muốn lưu sử dụng nút “Hủy bỏ”.
+409 Heading3 Tìm kiếm
+410 ListParagraph1 Trong màn hình danh sách các tin bài đã tạo sẽ có rất nhiều tin bài viết để dễ dàng tìm kiếm  có thể dùng chức năng tìm kiếm tin để lọc lấy tin cần thao tác, các tiêu chí lọc bao gồm tiêu đề tin, thời gian hiển thị.
+411 Heading3 Phân trang
+412 ListParagraph1 Khi số lượng tin bài nhiều hơn số lượng cho phép hiển thị trên 1 trang hệ thống sẽ phân trang. Số lượng bài viết trên 1 trang mặc định là 20, nếu muốn hiển thị nhiều hơn hãy thiết lập Page Size trên menubar phân trang. Các trang được phân đánh số thứ tự 1 2 3 4… để truy cập nhanh đến các trang chọn liên kết đến trang theo số trang.
+413 ListParagraph1 Các biểu tượng:
+414 ListParagraph1 Biểu tượng Xem  : Chỉ có thể xem thông tin bài viết mà không sửa được.
+415 ListParagraph1 Biểu tượng Sửa  :  Được phép sửa thông tin  bài viết.
+416 ListParagraph1 Biểu tượng Xóa : Xóa tin bài.
+417 ListParagraph1 d. Kéo module hiển thị tin bài vào trang chủ
+418 ListParagraph1 Có rất nhiều Module hiển thị tin bài như sau: 
+419 ListParagraph1 Slider Tin tức: Hiển thị các bản tin dưới dạng slider.
+420 ListParagraph1 Tin mới: Hiển thị các tin bài dạng danh sách dọc có hiệu ứng đi kèm.
+421 ListParagraph1 Tin tức dạng Tab: Hiển thị các tin bài theo các tab đơn, chỉnh phụ, lưới.
+422 ListParagraph1 Danh sách tin: Hiển thị các tin bài dạng danh sách dọc hoặc đơn tin.
+423 ListParagraph1 Tab tin tức: Hiển thị các tin bài dang tab.
+424 ListParagraph1 * Module Slider Tin tức:
+425 ListParagraph1 Kéo module vào trang như mục kéo module Menu đã hướng dẫn ở trên, sau khi module Slider tin tức được kéo vào trang sẽ được hiển thị như sau:
+426 ListParagraph1 
+427 hinh2 Module Slider tin tức hiển thị trên trang
+428 ListParagraph1 Kích vào nút cấu hình để cấu hình hiển thị module:
+429 ListParagraph1 
+430 hinh2 Cấu hình module slider tin tức
+431 ListParagraph1 Kiểu hiển thị: Cho phép cấu hình nhiều kiểu hiển thị (Mặc định, Hiển thị từng mục tin, Thư viện tin ảnh, Slider ngang), kiểu hiển thị được chọn là kiểu Mặc định.
+432 ListParagraph1 Thời gian hiệu ứng: Tính bằng ms do đó tùy vào thời gian hiển thị nhanh hay chậm người quản trị có thể cấu hình từ 3000ms -> 8000ms.
+433 ListParagraph1 Kiểu hiệu ứng: Cho phép chọn các kiểu hiệu ứng khác nhau (Fade, Show/Hide).
+434 ListParagraph1 Số bản ghi: Tổng số lượng bản ghi hiển thị.
+435 ListParagraph1 Số ký tự: Giới hạn số ký tự tiêu đề hiển thị.
+436 ListParagraph1 Kiểu bản tin: Có 3 kiểu bản tin Mặc định, Tin mới, Tin nổi bật. Đối với Tin mặc định mỗi khi có tin được thêm mới trong quản trị tin tức thì mặc định hiển thị ra ngoài trang chủ. Đối với Tin mới và Tin nổi bật sẽ dựa vào cấu hình tin bài trong quản trị được tích chọn tin mới hay tin nổi bật để hiển thị.
+437 ListParagraph1 Chỉ hiển thị tin nội bộ: Áp dụng với module tin nội bộ.
+438 ListParagraph1 Chỉ hiển thị tin có ảnh gắn kèm: Áp dụng với tin mới hoặc tin nổi bật.
+439 ListParagraph1 Tự chọn chuyên mục: Có thể chọn lấy tin từ toàn bộ chuyên mục hoặc chọn 1 chuyên mục hiển thị dựa theo từng kiểu hiển thị.
+440 ListParagraph1 Lấy từ toàn bộ chuyên mục: Lấy tất cả các bản tin.
+441 ListParagraph1 Lấy theo đường dẫn liên kết: Lấy bản tin dựa theo mã chuyên mục được truyền trên đường dẫn.
+442 ListParagraph1 
+443 ListParagraph1 * Module Tin mới
+444 ListParagraph1 Kéo module vào trang như mục kéo module Menu đã hướng dẫn ở trên, sau khi module Tin mới được kéo vào trang sẽ được hiển thị như sau:
+445 ListParagraph1 
+446 hinh2 Module Tin mới hiển thị trên trang
+447 ListParagraph1 Kích vào nút cấu hình để cấu hình hiển thị module:
+448 ListParagraph1 
+449 ListParagraph1 
+450 hinh2 Cấu hình module tin mới
+451 ListParagraph1 Hiệu ứng: Cho phép chọn các kiểu hiệu ứng khác nhau (Scroll, Fade, Auto).
+452 ListParagraph1 Thời gian hiệu ứng: Tính bằng ms do đó tùy vào thời gian hiển thị nhanh hay chậm người quản trị có thể cấu hình từ 3000ms -> 8000ms.
+453 ListParagraph1 Tổng số trang: Số trang hiển thị khi chuyển động.
+454 ListParagraph1 Bản ghi trên trang: Tổng số lượng tin hiển thị.
+455 ListParagraph1 Độ dài tin: Giới hạn số ký tự hiển thị ra ngoài.
+456 ListParagraph1 Kiểu bản tin: Có 3 kiểu bản tin Mặc định, Tin mới, Tin nổi bật. Đối với Tin mặc định mỗi khi có tin được thêm mới trong quản trị tin tức thì mặc định hiển thị ra ngoài trang chủ. Đối với Tin mới và Tin nổi bật sẽ dựa vào cấu hình tin bài trong quản trị được tích chọn tin mới hay tin nổi bật để hiển thị.
+457 ListParagraph1 Chỉ hiển thị tin nội bộ: Áp dụng với module tin nội bộ.
+458 ListParagraph1 Chỉ hiển thị tin có ảnh gắn kèm: Áp dụng với tin mới hoặc tin nổi bật.
+459 ListParagraph1 Lấy từ toàn bộ chuyên mục: Lấy tất cả các tin bài.
+460 ListParagraph1 Tự chọn chuyên mục: Lấy tin bài từ một hoặc nhiều chuyên chuyên mục chỉ định.
+461 ListParagraph1 
+462 ListParagraph1 * Module Tin dạng Tab:
+463 ListParagraph1 Kéo module vào trang như mục kéo module Menu đã hướng dẫn ở trên, sau khi module Tin dạng Tab được kéo vào trang sẽ được hiển thị như sau:
+464 ListParagraph1 
+465 hinh2 Module Tin tức dạng tab hiển thị trên trang
+466 ListParagraph1 Kích vào nút cấu hình để cấu hình hiển thị module:
+467 ListParagraph1 
+468 ListParagraph1 
+469 hinh2 Cấu hình module tin tức dạng tab
+470 ListParagraph1 Kiểu hiển thị: Cho phép cấu hình nhiều kiểu hiển thị (Tab đơn, Tab chính Tab phụ Tin bổ sung, Danh sách dạng lưới, Danh sách tab tin).
+471 ListParagraph1 Số bản tin hiển thị: Giới hạn số lượng tin bài hiển thị.
+472 ListParagraph1 Số ký tự tóm lược và tiêu đề: Giới hạn số ký tự tiêu đề và tóm lược hiển thị ra ngoài.
+473 ListParagraph1 Số trang: Đối với kiểu hiển thị khác nhau thì có thể đặt số trang để phân trang
+474 ListParagraph1 Loại bản tin: Có 3 kiểu bản tin Mặc định, Tin mới, Tin nổi bật. Đối với Tin mặc định mỗi khi có tin được thêm mới trong quản trị tin tức thì mặc định hiển thị ra ngoài trang chủ. Đối với Tin mới và Tin nổi bật sẽ dựa vào cấu hình tin bài trong quản trị được tích chọn tin mới hay tin nổi bật để hiển thị.
+475 ListParagraph1 Chuyên mục: Có thể chọn lấy tin từ toàn bộ chuyên mục hoặc chọn 1 chuyên mục hiển thị.
+476 ListParagraph1 Chỉ hiển thị tin nội bộ: Áp dụng với module tin nội bộ.
+477 ListParagraph1 Chỉ hiển thị tin có ảnh gắn kèm: Áp dụng với tin mới hoặc tin nổi bật.
+478 ListParagraph1 Chỉ lấy tin chuyên mục trong nhóm: Lấy các tin bài trong cùng 1 nhóm từ chuyên mục cha xuống các chuyên mục con.
+479 ListParagraph1 Lấy chuyên mục ko cùng nhóm: Lấy các tin bài khác nhóm không cùng chuyên mục cha.
+480 Style2 V. Quản trị liên hệ
+481  
+482 hinh2 Hình ảnh module quản trị liên hệ
+483  Các website thường có phần liên hệ (Contact us) để liên hệ với người quản trị website.
+484   
+485 hinh2 Hình ảnh module liên hệ
+486  Công việc của người quản trị là duyệt các thông tin liên hệ này và trả lời chúng.
+487  Module Quản trị liên hệ cung cấp cho người quản trị chức năng tìm kiếm tương tự như chức năng tìm kiếm tin bài.
+488 ListParagraph1 Nút lệnh : Mở cửa sổ “Chi tiết liên hệ” tại màn hình này người dùng có thể trả lời trực tiếp thông tin trong cửa sổ này, thông tin sau khi được trả lời sẽ hiển thị bên ngoài giao diện Liên hệ.
+489  
+490 hinh2 Hình ảnh cửa sổ “Chi tiết thông tin liên hệ”
+491 ListParagraph1 Nút lệnh trả lời thông tin liên hệ qua mail : Mở OutLook khi người dùng muốn trả lời thông tin liên hệ qua Email.
+492 ListParagraph1 Nút lệnh xóa   : Xóa thông tin liên hệ tương ứng. 
+493 Style2 VI. Quản trị liên kết website
+494  Một website thường liên kết với nhiều website khác để chia sẻ nội dung, quảng cáo. Website được liên kết đến thường là website tin tức, quảng cáo hoặc các site có quan hệ với nó.
+495   
+496 hinh2 Hình ảnh module “Quản trị liên kết website”
+497 ListParagraph1 Nút lệnh Thêm mới: Thêm mới một thông tin liên kết website.
+498  
+499 hinh2 Hình ảnh thêm mới liên kết website
+500 ListParagraph1 Tiêu đề: Tên của website liên kết tới.
+501 ListParagraph1 Địa chỉ: Địa chỉ của website liên kết tới.
+502 ListParagraph1 Ảnh: Ảnh đại diện hoặc logo của website liên kết tới (liên kết website có thể là đường link dạng text hoặc ảnh). Tham khảo cách upload ảnh trong phần quản trị tin tức.
+503 ListParagraph1 Thứ tự: Thứ tự hiển thị của các website liên kết.
+504 ListParagraph1 Để xem, sửa hoặc xóa các thông tin website liên kết, người dùng chỉ cần chọn liên kết dưới danh sách sau đó thực hiện các tác vụ.
+505 Style2 VII. Quản trị danh sách tin từ cổng thành viên
+506  Để có thể quản trị được danh sách tin từ cổng thành viên, từ màn hình Danh sách module người dùng chọn Quản trị danh sách tin từ cổng thành viên. Người quản trị có thể đặt chế độ duyệt tin tự động hoặc duyệt hiển thị lên site cha của các tin từ cổng thành viên thành viên .
+507 ListParagraph Duyệt tin tự động: người quản trị có thể đặt chế độ duyệt tin tự động trong khoảng một khoảng thời gian bằng cách: 
+508 ListParagraph Tích chọn vào mục Duyệt tin tự động
+509 ListParagraph Chọn Từ ngày, đến ngày
+510 ListParagraph Chọn nút lệnh “Cập nhật”
+511 ListParagraph Duyệt hiển thị tin lên site cha: người quản trị có thể cho các tin từ cổng thành viên được hiển thị lên site cha bằng cách:
+512 ListParagraph Chọn mục Xem ở cuối mỗi tin,  hiển thị màn hình chi tiết tin đó
+513 ListParagraph Tích chọn mục “Cho phép hiển thị tin”
+514 ListParagraph Chọn nút lệnh “Cập nhật”
+515  
+516 hinh2 Hình ảnh Quản trị danh sách tin từ cổng thành viên
+517  b. Kéo thả module danh sách tin vào trang
+518  Module được kéo thả như các module khác:
+519  
+520 hinh2 Module Tin tức từ cổng thành viên hiển thị trên trang
+521  Sau khi kéo thả module, người quản trị cấu hình module để hiển thị nội dung:
+522 ListParagraph Tiêu đề: Tiêu đề hiển thị trên module.
+523 ListParagraph Lấy tin từ: Bao gồm 2 kiểu lấy tin là Tin từ cổng thành viên và Tin từ cổng chính.
+524 ListParagraph Số bản ghi trên trang: Giới hạn số bản ghi hiển thị.
+525 ListParagraph Số ký tự tiêu đề: Giới hạn số ký tự hiển thị.
+526 ListParagraph Hiển thị ảnh đại diện: Cho phép ẩn hoặc hiện ảnh đại diện của tin bài.
+527  
+528 hinh2 Cấu hình module tin tức từ cổng thành viên
+529 Style1 PHẦN IV. THƯ VIỆN MULTIMEDIA
+530  Một website thường có thư viện hình ảnh, thư viện audio, thư viện video các thư viện này đều có điểm chung là đều quản lý nội dung theo chủ đề và nội dung là các file ảnh, audio, video. Sau đây tôi sẽ hướng dẫn cách làm việc với một module quản trị thư viện hình ảnh, các module khác các có thể thao tác tương tự.
+531 Style2 I. Quản trị thư viện hình ảnh
+532  
+533 hinh2 Module quản trị thư viện hình ảnh
+534 Heading3 a. Tạo chủ đề
+535 ListParagraph1 Một thư viện ảnh luôn có rất nhiều ảnh để quản lý một các khoa học cần gom các bức ảnh có liên quan vào một nhóm (chủ đề). Bắt đầu công việc chọn nút lệnh “Quản lý chủ đề” có biểu tượng  để mở của sổ quản lý chủ đề.
+536 ListParagraph1 
+537 ListParagraph1 
+538 hinh2 Quản trị chủ đề thư viện ảnh
+539 ListParagraph1 Các nút lệnh
+540 ListParagraph1 Thêm mới nút cha: Tạo chủ đề cấp một.
+541 ListParagraph1 Thêm mới nút con: Tạo chủ đề con của chủ đề đang chọn.
+542 ListParagraph1 Sửa: Thay đổi thông tin của chủ đề.
+543 ListParagraph1 Xóa: Xóa chủ đề.
+544 ListParagraph1 Cập nhật: Lưu thông tin chủ đề sau khi tạo mới hoặc sửa đổi.
+545 ListParagraph1 Hủy: Hủy bỏ thao tác “Thêm” hoặc “Sửa”.
+546 ListParagraph1 Thông tin một chủ đề
+547 ListParagraph1 Tên chủ đề: Nêu lên đặc điểm, ý nghĩa của nhóm.
+548 ListParagraph1 Thứ tự: Thứ tự chủ đề.
+549 ListParagraph1 Ảnh đại diện: Ảnh đại diện cho chủ đề (tham khảo cách upload ảnh trong module Quản trị tin tức).
+550 ListParagraph1 URL: Liên kết chủ đề đến một bài viết, hay một địa chỉ liên kết nào đó.
+551 ListParagraph1 Mô tả: Thông tin mô tả về chủ đề.
+552 ListParagraph1 Thao tác
+553 ListParagraph1 Tạo chủ đề cấp 1
+554 ListParagraph1 Chọn nút lệnh “Thêm mới nút cha”
+555 ListParagraph1 Điền thông tin chủ đề
+556 ListParagraph1 Chọn nút “Cập nhật”
+557 ListParagraph1 Tạo chủ đề con
+558 ListParagraph1 Chọn chủ đề cần thêm chủ đề con ở danh sách bên trái.
+559 ListParagraph1 Chọn nút lệnh “Thêm mới nút con”
+560 ListParagraph1 Điền thông tin chủ đề
+561 ListParagraph1 Chọn nút “Cập nhật”
+562 ListParagraph1 Sửa chủ đề 
+563 ListParagraph1 Chọn chủ đề cần sửa
+564 ListParagraph1 Sửa thông tin của chủ đề
+565 ListParagraph1 Chọn nút “Cập nhật”
+566 ListParagraph1 Xóa chủ đề: Chọn chủ đề cần xóa, thực hiện nút lệnh “Xóa”
+567 ListParagraph1 Hủy thao tác: Chọn nút lênh “Hủy”
+568  
+569 hinh2 Kết quả thêm mới các chủ đề
+570 Heading3 b. Tạo các bộ sưu tập ảnh theo chủ đề
+571 ListParagraph1 Quay trở về giao diện danh sách thư viện ảnh chọn nút lệnh Thêm mới, màn hình chi tiết thư viện sẽ hiển thị như hình bên dưới:
+572  
+573 hinh2 Tạo bộ sưu tập hình ảnh
+574  Một dung của một bộ thư viện ảnh bao gồm các trường thông tin sau:
+575 ListParagraph1 Tiêu đề: Tên bộ sưu tập
+576 ListParagraph1 Ảnh đại diện: Ảnh đại diện bộ sưu tập.
+577 ListParagraph1 Chuyên mục: Bộ sưu tập sẽ hiển thị trong các bài viết thuộc chuyên mục bài viết đã tạo ở module Quản trị chuyên mục bài viết.
+578 ListParagraph1 Bài viết: Bộ sưu tập sẽ hiển thi ở một bài viết cụ thể. Nút lệnh “Hủy” để xóa bài viết này.
+579 ListParagraph1 Tùy chọn “Tin mới”: Bộ sưu tập được xuất hiện trong module hiển thị tin mới.
+580 ListParagraph1 Tùy chọn “Tin nổi bật”: Bộ sưu tập sẽ xuất hiện trong module hiển thị tin nổi bật.
+581 ListParagraph1 Tùy chọn“Tin nội bộ”: Bộ sưu tập sẽ xuất hiện trong tin tức nội bộ.
+582 ListParagraph1 Tùy chọn “Hiển thị tin phản hồi”: Cho phép hiển thị tin phẩn hồi về bộ sưu tập.
+583 ListParagraph1 Mô tả: Thông tin mô tả về bộ sưu tập.
+584 ListParagraph1 Danh sách ảnh trong bộ sưu tập:
+585 ListParagraph1 Thêm mới: Thêm mới một ảnh vào bộ sưu tập
+586 ListParagraph1 Chọn ảnh: Chọn ảnh upload lên bộ sưu tập
+587 ListParagraph1 Nhập thông tin: Tiêu đề ảnh,mô tả
+588 ListParagraph1 Lưu lại thông tin hoặc hủy bỏ
+589 ListParagraph1 Sửa thông tin ảnh: Chọn nút lệnh 
+590 ListParagraph1 Xóa ảnh: Chọn nút lệnh 
+591 ListParagraph1 Danh sách chủ đề: Một bộ sưu tập nhất thiết phải thuộc một chủ đề, chọn chủ đề ở danh sách bên phải sao cho tên chủ đề bao quát được nội dung của bộ sưu tập.
+592 ListParagraph1 Duyệt hiển thị: Cho phép Bộ sưu tập được hiển thị tại các module hiển thị.
+593 Heading3 c. Tìm kiếm một bộ sưu tập ảnh
+594  Các tiêu chí tìm kiếm:
+595 ListParagraph1 Tiêu đề: Tên bộ sưu tập
+596 ListParagraph1 Chủ đề: Theo chủ đề của bộ sưu tập
+597 ListParagraph1 Ngày tháng: Theo thời gian tạo bộ sưu tập
+598 ListParagraph1 
+599 hinh2 Kết quả tìm kiếm bộ sưu tập
+600 Heading3 d. Kéo module thư viện ảnh vào trang
+601  Module thư viện ảnh có thể kéo vào trang chủ hoặc các trang chuyên mục. Muốn kéo module vào trang chuyên mục thì người quản trị phải đặt trang chuyên mục đó là Trang riêng hoặc một Trang thành phần mới để tránh ảnh hưởng đến các trang chuyên mục khác.
+602  Chọn nhóm module Thư viện Multimedia và sử dụng 2 module Danh sách thư viện ảnh và Thư viện ảnh để kéo thả vào phân vùng trên giao diện.
+603  
+604 hinh2 Module Danh sách thư viện ảnh và thư viện ảnh
+605  Danh sách thư viện ảnh sau khi kéo module vào trang, người quản trị cấu hình hiển thị cho module:
+606  
+607 hinh2 Cấu hình module danh sách thư viện ảnh
+608  Sau khi cấu hình các album được hiển thị ra ngoài, kích vào 1 album hệ thống sẽ tạo ra 1 trang mới, người dùng kéo thả lại các module hiển thị trên trang đó, kéo module Thư viện ảnh và cấu hình:
+609  
+610 hinh2 Cấu hình thư viện ảnh
+611 Style2 II. Quản trị thư viện video
+612  Thao tác tương tự như chức năng Quản trị thư viện ảnh.
+613  
+614 hinh2 Hình ảnh module quản trị thư viện Video
+615 Style2 III. Quản trị thư viện audio
+616  Thao tác tương tự như chức năng Quản trị thư viện ảnh.
+617  
+618 hinh2 Hình ảnh thư viện module quản trị thư viện Audio
+619 Style1 PHẦN V. TIỆN ÍCH QUẢNG CÁO
+620 Style2 I. Quản trị bình chọn
+621  Muốn thăm dò ý kiến khách hàng, muốn thu thập đánh giá của độc giả, hãy bắt đầu bằng cách tạo ra một cuộc bình chọn, đánh giá.
+622  
+623 hinh2 Hình ảnh module quản trị bình chọn
+624 Heading3 a. Tạo một cuộc bình chọn
+625 ListParagraph1 Để tạo một cuộc bình chọn chọn nút lệnh “Thêm mới” cửa sổ soạn thảo nội dung cuộc bình chọn mở ra.
+626  
+627 hinh2 Hình ảnh cửa sổ soạn thảo nội dung cuộc bình chọn
+628  Nội dung cửa sổ bình chọn bao gồm các trường thông tin sau:
+629 ListParagraph1 Tiêu đề bình chọn: Tên của cuộc bình chọn.
+630 ListParagraph1 Mô tả: Mô tả về thể lệ bình chọn, thông tin cuộc bình chọn…
+631 ListParagraph1 Kiểu bình chọn: Bao gồm đơn lựa chọn và đa lựa chọn.
+632 ListParagraph1 Từ ngày, đến ngày: Thời gian diễn ra cuộc bình chọn
+633 ListParagraph1 Duyệt hiển thị: Cho phép hiển thị cuộc bình chọn này.
+634 ListParagraph1 Riêng tư: Có công bố rộng rãi không.
+635 ListParagraph1 Hiển thị kết quả: Cho phép hiển thị kết quả ngay sau khi bầu chọn.
+636 ListParagraph1 Danh sách nội dung bình chọn: Thông tin về các đáp án lựa chọn.
+637 ListParagraph1 Nút lệnh Thêm mới : Thêm mới một đáp án lựa chọn.
+638 ListParagraph1 Nút lệnh Cập nhật : Lưu lại thông tin đáp án lựa chọn đã nhập.
+639 ListParagraph1 Nút lệnh Hủy : Hủy thao tác Thêm mới hoặc Sửa.
+640 ListParagraph1 Nút lệnh Xóa : Xóa thông tin đáp án lựa chọn.
+641 ListParagraph1 Nút lệnh Sửa : Sửa lại thông tin đáp án lựa chọn.
+642 ListParagraph1 Nút lệnh Cập nhật: Lưu lại thông tin bình chọn.
+643 ListParagraph1 Nút lệnh Thoát: Tắt cửa sổ soạn thảo bình chọn.
+644 Heading3 b. Sửa/Xóa thông tin cuộc bình chọn
+645 ListParagraph1 Chọn nút lệnh sửa  tương ứng với cuộc bình chọn cần sửa.
+646 ListParagraph1 Chọn nút lệnh xóa  tương ứng với cuộc bình chọn cần xóa.
+647 Heading3 c. Tìm kiếm cuộc bình chọn
+648 ListParagraph1 Điền các tiêu chí tìm kiếm và thực hiện nút lệnh “Tìm kiếm”. Chọn nút “Bỏ tìm kiếm” để bỏ chế độ tìm kiếm.
+649 ListParagraph1 Tiêu chí tìm kiếm bao gồm: Tiêu đề bình chọn, Thời gian (từ ngày đến ngày)
+650 Heading3 d. Kéo thả Module bình chọn
+651 ListParagraph1 Thao tác kéo thả module vào trang như kéo thả các module khác, Sau khi kéo module vào trang, người quản trị phải cấu hình hiển thị Bình chọn
+652 ListParagraph1 
+653 hinh2 Cấu hình module bình chọn
+654 Style2 II. Quản trị quảng cáo
+655 ListParagraph1 Quảng cáo là một phần không thể thiếu của một website, đôi khi nó mang lại lợi nhuận cho website hoặc nhằm quảng bá một thông tin nào đó.
+656  
+657 hinh2 Hình ảnh module Quản trị quảng cáo
+658 Heading3 a. Tạo một quảng cáo
+659 ListParagraph1 Chọn nút lệnh “Thêm mới” và bắt đầu soạn thảo nội dung quảng cáo.
+660  Thông tin quảng cáo bao gồm:
+661 ListParagraph1 Tiêu đề: Tên của quảng cáo.
+662 ListParagraph1 Nội dung: Nội dung của quảng cáo có thể là Text, Image, Video…
+663 ListParagraph1 URL: Liên kết của quảng cáo khi click.
+664 ListParagraph1 Thời gian hiển thị: Từ ngày-đến ngày.
+665 ListParagraph1 Duyệt hiển thị: Cho phép quảng cáo được hiển thị.
+666  Nút lệnh Cập nhật: Lưu thông tin sau khi tạo hoặc sửa quảng cáo.
+667  Nút lệnh Thoát: Thoát khỏi của sổ soạn thảo thông tin quảng cáo.
+668  
+669 hinh2 Hình ảnh cửa sổ soạn thảo thông tin quảng cáo
+670 Heading3 b. Tìm kiếm thông tin quảng cáo
+671 ListParagraph1 Dựa theo tên quảng cáo và ngày tháng hiển thị quản cáo điền thông tin tìm kiếm rồi chọn nút lệnh “Tìm kiếm”. Để bỏ trạng thái tìm kiếm chọn nút lệnh “Bỏ tìm kiếm”.
+672 ListParagraph1 Tiêu chí tìm kiếm bao gồm các thông tin: Tiêu đề quảng cáo, Thời gian (Từ ngày đến ngày).
+673 Heading3 c. Sửa thông tin quảng cáo
+674 ListParagraph1 Chọn nút lệnh sửa  tương ứng với quảng cáo cần sửa.
+675 Heading3 d. Xóa quảng cáo
+676 ListParagraph1 Chọn nút lệnh xóa  tương ứng với quảng cáo cần xóa.
+677 Heading3 e. Kéo thả Module quảng cáo
+678 ListParagraph1 Thao tác kéo thả module vào trang như kéo thả các module khác, Sau khi kéo module vào trang, người quản trị phải cấu hình hiển thị Quảng cáo.
+679 ListParagraph1 
+680 hinh2 Hình ảnh cửa sổ cấu hình thông tin quảng cáo
+681 Style2 III. Quản trị danh sách khách hàng tiêu biểu
+682  Một website bán hàng thường có các khách hàng tiêu biểu khách hàng VIP mà quan tâm. Để lưu trữ thông tin của khách hàng hệ thông cung cấp chức năng quản lý danh sách khách hàng tiêu biểu.
+683  Thông tin của một khách hàng bao gồm:
+684 ListParagraph1 Tên khách hàng
+685 ListParagraph1 Ngành nghề
+686 ListParagraph1 Điện thoại
+687 ListParagraph1 Địa chỉ
+688 ListParagraph1 URL: Có thể khách hàng là một công ty có website
+689 ListParagraph1 Logo: Logo của công ty khách hàng hoặc ảnh khách hàng.
+690  
+691 hinh2 Hình ảnh Module quản trị khách hàng tiêu biểu
+692  Các thao tác:
+693 ListParagraph1 Nút lệnh Thêm mới: Thêm mới một khách hàng vào danh sách.
+694 ListParagraph1 Nút lệnh Sửa: Sửa thông tin khách hàng được chọn.
+695 ListParagraph1 Nút lệnh Xóa: Chọn khách hàng cần xóa và thực hiện nút lệnh xóa.
+696 ListParagraph1 Nút lệnh Cập nhật: Lưu thông tin khách hàng sau khi cập nhật.
+697 ListParagraph1 Nút lệnh Hủy: Hủy bỏ thao tác “Thêm mới” hoặc “Sửa”.
+698 ListParagraph1 
+699 Style2 IV. Quản trị Hỏi đáp đơn giản
+700 Heading3 a. Quản trị danh mục câu hỏi
+701  
+702 hinh2 Hình ảnh Module quản trị danh mục câu hỏi
+703  
+704 Heading3 b. Quản trị danh sách câu hỏi
+705  Người quản trị có thể sửa, xóa và cho hiển thị câu hỏi lên trang chủ:
+706 ListParagraph1 Sửa câu hỏi: chọn câu hỏi muốn sửa  ấn nút “Sửa” ở cuối mỗi câu hỏi  hiển thị màn hình câu hỏi  sửa nội dung và ấn nút Cập nhật để lưu nội dung đã sửa
+707 ListParagraph1 Xóa câu hỏi: chọn câu hỏi muốn xóa  ấn nút “Xóa”  đã xóa câu hỏi đã chọn
+708  
+709 hinh2 Hình ảnh Module quản trị danh sách câu hỏi
+710 Heading3 c. Tích hợp module vào trang
+711  Cho phép người quản trị kéo thả Module mới và tích hợp Module vào các phân vùng hiển thị trên trang.
+712  
+713 hinh2 Hình ảnh Module hiển thị Hỏi đáp
+714 Heading3 d. Hủy Module trên trang
+715  Cho phép người quản trị gỡ bỏ Module và các thông tin liên quan tới Module trên trang.
+716 Style2 V. Quản trị Biểu mẫu thông tin
+717  Chọn mục Cấu hình biểu mẫu thông tin hiển thị màn hình Định nghĩa các biểu mẫu. Người quản trị có thể thêm mới, sửa, xóa biểu mẫu thông tin.
+718 ListParagraph1 Thêm mới: Để tạo một biểu mẫu: từ màn hình quản trị biểu mẫu thông tin, ấn nút “Thêm mới” để thêm mới một biểu mẫu thông tin
+719 ListParagraph1 Tên biểu mẫu: nhập tên biểu mẫu.
+720 ListParagraph1 Tên đăng nhập: nhập tên đăng nhập vào hệ thống
+721 ListParagraph1 Nội dung: phần soạn thảo sẽ chèn các trường dữ liệu bằng cách ấn vào nút “Chèn trường dữ liệu”: chọn các trường dữ liệu phù hợp với biểu mẫu sẽ tạo.
+722 ListParagraph1 Sau khi soạn thảo nội dung biểu mẫu  ấn nút “Cập nhật” để thêm mới một biểu mẫu thông tin.
+723 ListParagraph1 Sửa: chọn biểu mẫu muốn sửa, ấn nút “Sửa”  tiến hành sửa thông tin xong  ấn nút “Cập nhật” để cập nhật thông tin đã sửa
+724 ListParagraph1 Xóa: chọn biểu mẫu muốn xóa và ấn nút “xóa”
+725  
+726 hinh2 Hình ảnh Module quản trị biểu mẫu thông tin
+727 Style2 VI. Quản trị Lịch công tác
+728 Heading3 a. Tạo Phòng ban và thêm người dùng vào phòng ban
+729  Cho phép tạo ra các phòng ban và gán người dùng vào phòng ban đó
+730  
+731 hinh2 Hình ảnh Module quản trị phòng ban
+732 Heading3 b. Thêm lịch công tác lãnh đạo
+733  
+734 hinh2 Hình ảnh Module thêm lịch công tác lãnh đạo
+735 Heading3 c. Thêm lịch công tác phòng
+736  
+737 hinh2 Hình ảnh Module thêm lịch công tác phòng ban
+738 Heading3 d. Tích hợp module vào trang và Hủy module trên trang
+739  Cho phép thành viên kéo thả Module mới và tích hợp Module vào các phân vùng hiển thị trên trang.
+740  
+741 hinh2 Hình ảnh Module hiển thị lịch công tác
+742  Cho phép thành viên quản trị gỡ bỏ Module và các thông tin liên quan tới Module trên trang
+743 Style2 VII. Quản trị nhắn tin SMS
+744  Chức năng nhắn tin SMS: nhắn tin SMS từ các phòng ban đến nhân viên của các phòng ban tương ứng thông qua module nhắn tin SMS trên Portal (Kết nối với service SMS Brandname).
+745  
+746 Style2 VIII. Quản trị danh sách chứng chỉ năng lực hoạt động của các công ty
+747  Cập nhật danh sách chứng chỉ năng lực hoạt động của các công ty tham gia thầu
+748  
+749 Style1 PHẦN VI. MODULE CHO KHỐI CHÍNH QUYỀN
+750 Style2 I. Quản trị Thủ tục hành chính công 2
+751 Heading3 a. Tạo Cơ quan thực hiện Thủ tục công
+752  Cho phép tạo ra các cơ quan thực hiện 
+753  
+754 hinh2 Hình ảnh Module thêm mới cơ quan hành chính công
+755 Heading3 b. Tạo Lĩnh vực
+756  Một linh vực bao gồm các trường thông tin sau: 
+757  -Tên lĩnh vực: nhập tên lĩnh vực.
+758  -Cơ quan thực hiện: tích chọn cơ quan thực hiện
+759  Sau khi nhập đủ thông tin, ấn nút “Cập nhật” để thêm mới một lĩnh vực thực hiện
+760  
+761 Heading3 c. Thêm mới dịch vụ công
+762  -Chọn lĩnh vực thực hiện
+763  -Ấn nút “Thêm mới”: hiển thị màn hình thêm mới thủ tục hành chính
+764  -Nhập tên thủ tục hành chính công
+765  -Nhập nội dung thủ tục hành chính công
+766  -Đính kèm tệp tin (nếu có)
+767  -Ấn nút “Cập nhật” để thêm mới một thủ tục hành chính công
+768  
+769  
+770 hinh2 Hình ảnh Module thêm mới dịch vụ công
+771 Heading3 d. Tìm kiếm Thủ tục công
+772  Có thể tìm kiếm theo các tiêu chí: Từ khóa, cơ quan thực hiện, lĩnh vực
+773  
+774 hinh2 Hình ảnh Module hiện thị tìm kiếm thủ tục công
+775 Heading3 e. Tích hợp module vào trang
+776  Cho phép thành viên kéo thả Module mới và tích hợp Module vào các phân vùng hiển thị trên trang.
+777  
+778 hinh2 Hình ảnh Module thủ tục hành chính công
+779 Style2 II. Quản trị Công báo
+780 Heading3 a. Tạo Công báo
+781  Để tạo một công cáo mới, từ màn hình Quản trị công báo, người dùng chọn nút lệnh Thêm mới, sau khi màn hình Soạn thảo công báo hiển thị, người dùng nhập các thông tin yêu cầu sau đó chọn Cập nhật để lưu lại thông tin hoặc Hủy bỏ nếu không muốn lưu lại.
+782  
+783 hinh2 Hình ảnh Module quản trị Công báo
+784  Một công báo bao gồm các trường thông tin sau:
+785 ListParagraph Số hiệu văn bản: Thông tin số hiệu công báo.
+786 ListParagraph Số công báo: Thông tin số công báo.
+787 ListParagraph Số trang: Số trang tài liệu công báo ban hành.
+788 ListParagraph Trích yếu: Thông tin trích yêu của công báo.
+789 ListParagraph Loại văn bản: Thông tin loại văn bản công báo. Có thể thêm, sửa, xóa loại văn bản khi chọn vào tiêu đề Loại văn bản.
+790 ListParagraph Cơ quan ban hành: Thông tin cơ quan ban hành công báo. Có thể thêm, sửa, xóa loại văn bản khi chọn vào tiêu đề Cơ quan ban hành.
+791 ListParagraph Người ký: Thông tin người quyết định ký ban hành văn bản.
+792 ListParagraph Ngày ban hành: Thông tin ngày ra quyết định ban hành công báo.
+793 ListParagraph Ngày hiệu lực: Thông tin ngày có hiệu lực của công báo.
+794 ListParagraph Nhóm nội dung: Chia làm 2 nhóm văn bản công báo là Văn bản quy phạm và Văn bản khác.
+795 ListParagraph File đính kèm: File công báo chi tiết. Một công báo có thể chứa nhiều file, người dùng có thể chọn nút lệnh Thêm file đính kèm để thêm một file cho công báo
+796 hinh2 
+797  
+798 hinh2 Hình ảnh Module quản trị Thêm mới Công báo
+799 Heading3 b. Tìm kiếm Công báo
+800  Có thể tìm kiếm công báo theo các tiêu chí: Từ khóa, trích yếu, cơ quan ban hành, ngày ban hành, số văn bản, loại văn bản, người ký 
+801  
+802 hinh2 Hình ảnh Module tìm kiếm Công báo
+803 Heading3 c. Tích hợp module vào trang
+804  Cho phép thành viên kéo thả Module mới và tích hợp Module vào các phân vùng hiển thị trên trang.
+805  
+806 hinh2 Hình ảnh Module hiển thị Công báo
+807 Heading3 d. Hủy Module trên trang
+808  Cho phép thành viên quản trị gỡ bỏ Module và các thông tin liên quan tới Module trên trang.
+809 Style2 III. Quản trị Văn bản điều hành
+810 Heading3 a. Tạo văn bản điều hành
+811  Cho phép tạo ra văn bản chỉ đạo điều hành… 
+812  
+813 hinh2 Hình ảnh Module quản trị văn bản điều hành
+814  Kích thêm mới để thêm mới văn bản:
+815  
+816 hinh2 Hình ảnh Module Thêm mới văn bản điều hành
+817 ListParagraph1 -Số hiệu: Thông tin số hiệu văn bản
+818 ListParagraph1 -Trích yếu: Thông tin nội dung tóm tắt văn bản
+819 ListParagraph1 -Lĩnh vực: Thông tin lĩnh vực của văn bản, có thể kích chọn lĩnh vực để tạo lĩnh vực
+820 ListParagraph1 -Loại văn bản: Thông tin loại văn bản của văn bản, có thẻ kích chọn loại văn bản để tạo loại văn bản
+821 ListParagraph1 -Cơ quan ban hành: Thông tin cơ quan ban hành văn bản, có thể kích chọn cơ quan ban hành để tạo cơ quan ban hành
+822 ListParagraph1 -Ngày ban hành, ngày có hiệu lực: Thông tin ngày ban hành và ngày có hiệu lực của văn bản.
+823 ListParagraph1 -Người ký: người ký chịu trách nhiệm về nội dung văn bản
+824 ListParagraph1 -Tệp đính kèm: File đính kèm chi tiết của văn bản, ấn nút này để trình duyệt tới tệp đính kèm với văn bản
+825 Heading3 b. Tìm kiếm văn bản điều hành
+826  Có thể tìm kiếm văn bản theo các tiêu chí bằng cách chọn các mục chủ đề văn bản, lĩnh vực, cơ quan, năm ban hành và ấn nút “Tìm kiếm” để tìm văn bản theo tiêu chí đã chọn 
+827 Heading3 c. Tích hợp module vào trang
+828  Cho phép thành viên kéo thả Module mới và tích hợp Module vào các phân vùng hiển thị trên trang.
+829  
+830 hinh2 Hình ảnh Module hiển thị văn bản điều hành
+831 Heading3 d. Hủy Module trên trang
+832  Cho phép thành viên quản trị gỡ bỏ Module và các thông tin liên quan tới Module trên trang.
+833 Style2 IV. Quản trị Module gửi nhận văn bản nội bộ
+834 Heading3 a. Quản trị phòng ban đơn vị
+835  
+836 hinh2 Hình ảnh quản trị phòng ban đơn vị
+837 ListParagraph1 Tạo phòng ban cấp 1: từ màn hình Quản trị phòng ban đợn vị, chọn “Thêm mới nút cha” hiển thị màn hình tạo phòng ban cấp 1.
+838 ListParagraph1 Tên phòng ban: nhập tên của phòng ban cần tạo.
+839 ListParagraph1 Mô tả: mô tả về phòng ban.
+840 ListParagraph1 Nhấn nút “Cập nhật” để thêm mới một phòng ban.
+841 ListParagraph1 Tạo phòng ban cấp con: từ màn hình Quản trị phòng ban đợn vị, chọn phòng ban cấp 1, chọn nút “Thêm mới nút con” hiển thị màn hình tạo phòng ban cấp 2.
+842 ListParagraph1 Tên phòng ban: nhập tên của phòng ban cấp con thuộc phòng ban cấp cha đã chọn.
+843 ListParagraph1 Mô tả: mô tả về phòng ban cấp con.
+844 ListParagraph1 Nhấn nút “Cập nhật” để thêm mới một phòng ban cấp con.
+845 Heading3 b. Thêm người dùng vào phòng ban
+846 ListParagraph1 Từ màn hình Quản trị phòng ban, chọn phòng ban muốn thêm người vào, ấn nút “Thêm người vào phòng ban”  hiển thị màn hình Quản trị danh sách thành viên.
+847 ListParagraph1 Trên màn hình Quản trị danh sách thành viên, tích chọn những thành viên muốn thêm vào phòng ban đã chọn  ấn nút “Cập nhật”.
+848  
+849 hinh2 Hình ảnh Thêm thành viên vào phòng ban
+850  Sửa phòng ban: chọn phòng ban muốn sửa và ấn nút “Sửa”  sửa phòng ban đã chọn.
+851  Xóa phòng ban: chọn phòng ban muốn xóa và ấn nút lệnh “Xóa”  xóa phòng ban đã chọn.
+852 Heading3 c. Quản trị gửi nhận văn bản nội bộ
+853  Chọn mục Danh sách module  Quản trị gửi nhận văn bản nội bộ, sau đó tiến hành thêm mới các trường thông tin phục vụ cho Module gửi nhận văn bản nội bộ:
+854  
+855 hinh2 Hình ảnh Thêm mới chủ đề văn bản
+856 ListParagraph1 Ký hiệu: Từ màn hình Quản trị gửi nhận văn bản nội bộ, lựa chọn Ký hiệu tại menu trái, người dùng có thể thêm, sửa xóa các thông tin Ký hiệu của văn bản nội bộ, bao gồm các trường thông tin sau:
+857 ListParagraph1 Ký hiệu: Thông tin ký hiệu của văn bản.
+858 ListParagraph1 Nội dung: Thông tin mô tả chi tiết ký hiệu.
+859 ListParagraph1 Người ký: Từ màn hình Quản trị gửi nhận văn bản nội bộ, lựa chọn Người ký tại menu trái, người dùng có thể thêm, sửa xóa các thông tin Người ký của văn bản nội bộ, bao gồm các trường thông tin sau:
+860 ListParagraph1 Người ký: Thông tin tên người ký văn bản.
+861 ListParagraph1 Chức vụ: Thông tin chức vụ của người ký.
+862 ListParagraph1 Gán người dùng hệ thống: Mapping dữ liệu người dùng trong hệ thống với người ký phục vụ việc gửi nhận văn bản.
+863 ListParagraph1 Lịch sử thao tác: Từ màn hình Quản trị gửi nhận văn bản nội bộ, lựa chọn Lịch sử thao tác tại menu trái, màn hình này lưu trữ lại thông tin các tác vụ người dùng thao tác trên văn bản.
+864 ListParagraph1 Phân quyền: Từ màn hình Quản trị gửi nhận văn bản nội bộ, lựa chọn Phân quyền tại menu trái, màn hình này cho phép Admin có thể phân quyền cho các tài khoản khác để có thể xem hoặc thao tác gửi nhận văn bản.
+865 ListParagraph1 Phân nhóm cơ quan: Từ màn hình Quản trị gửi nhận văn bản nội bộ, lựa chọn Phân nhóm cơ quan tại menu trái, người dùng có thể nhóm các đơn vị gửi nhận văn bản nhằm mục đích gửi nhanh cho một nhóm cơ quan nào đó.
+866 Heading3 d. Tích hợp Module vào Trang và hủy module trên trang
+867  Cho phép thành viên kéo thả Module mới và tích hợp Module vào các phân vùng hiển thị trên trang.
+868  
+869 hinh2 Hình ảnh Module hiển thị Gửi nhận văn bản nội bộ
+870  e. Hủy module
+871  Cho phép thành viên quản trị gỡ bỏ Module và các thông tin liên quan tới Module trên trang.
+872 Style2 V. Module Chuyên trang Hỏi đáp
+873  Người dân gửi các câu hỏi đến từng sở ban ngành quận huyện, có thể xem các câu hỏi, câu trả lời từ danh sách các đơn vị như hình dưới: 
+874  
+875 hinh2 Hình ảnh Module Chuyên trang Hỏi đáp
+876 Images 
+877  Để gửi câu hỏi, người dân chọn nút lệnh Gửi câu hỏi trên màn hình và nhập các thông tin bắt buộc để gửi các câu hỏi, chọn các đơn vị để gửi các câu hỏi. Các thông tin yêu cầu gửi câu hỏi như hình bên dưới:
+878  
+879 hinh2 Hình ảnh Module Gửi câu hỏi
+880  
+881  Sau khi câu hỏi đã được gửi đi trong trạng thái chờ tiếp nhận, đơn vị nhận được câu hỏi từ người dân có trách nhiệm: tiếp nhận -> đang trả lời -> chờ kiểm duyệt -> chờ xuất bản. Câu hỏi sau khi được xuất bản sẽ được chuyển sang trạng thái Đã trả lời.
+882  Câu hỏi không hợp lệ sẽ được chuyển sang trạng thái Không hợp lệ - Đã xóa
+883  
+884 hinh2 Hình ảnh Module Quản trị hỏi đáp
+885 Style2 VI. Module Lấy ý kiến dự thảo văn bản
+886  Module cho phép tạo văn bản và người dân có thể đóng góp ý kiến cho văn bản đó.
+887  
+888 hinh2 Hình ảnh Module hiển thị Lấy ý kiến dự thảo văn bản
+889  Người dân có thể xem toàn bộ văn bản hoặc tải văn bản về. Sau khi xem nội dung người dùng kích vào tên văn bản để đóng góp ý kiến:
+890  
+891 hinh2 Hình ảnh Module Gửi góp ý dự thảo văn bản
+892  a. Quản trị module lấy ý kiến dự thảo văn bản
+893  Người quản trị kích vào Danh sách module  Quản trị văn bản lấy ý kiến góp ý
+894  
+895 hinh2 Hình ảnh Module Quản trị văn bản lấy ý kiến góp ý
+896  Người quản trị dùng chức năng Thêm mới để thêm mới văn bản góp ý, thông tin của một văn bản góp ý bao gồm:
+897 ListParagraph Số hiệu văn bản: Thông tin số hiệu của văn bản.
+898 ListParagraph Tiêu đề văn bản: Thông tin tiêu đề của văn bản.
+899 ListParagraph Ngày bắt đầu và Ngày kết thúc: Thời gian được phép góp ý, mặc định là 30 ngày sau khi chọn ngày bắt đầu.
+900 ListParagraph Trích yếu: Thông tin mô tả văn bản góp ý.
+901 ListParagraph Tài liệu đính kèm: Tài liệu chi tiết của văn bản.
+902  
+903 hinh2 Hình ảnh Module Thêm mới văn bản lấy ý kiến góp ý
+904  Sau khi tạo văn bản góp ý, Người quản trị chỉ việc kéo module hiển thị trên trang văn bản sẽ được hiển thị trên trang chủ.
+905  Ngoài thêm mới, người quản trị có thể sửa xóa nội dung văn bản.
+906 Style2 VII. Module Đối thoại trực tuyến
+907  Đối thoại trực tuyến là một hình thức Hỏi – Đáp giữa 1 MC với 1 khách mời hoặc nhiều khách mời. Câu hỏi và câu trả lời được thể hiện bằng chữ và Video đăng tải song song với quá trình diễn ra chương trình tại hiện trường
+908  
+909 hinh2 Hình ảnh Module Đối thoại trực tuyến
+910  a. Quản trị Đối thoại
+911  
+912 hinh2 Hình ảnh Module Quản trị đối ngoại
+913  Phần quản trị quản lý theo mô hình 4 cấp, bao gồm các tài khoản: admin, kiểm duyệt, phỏng vấn, chuyên viên.
+914  Mở mới một chương trình đối thoại trực tuyến hay sửa hoặc xóa bớt chương trình, chỉnh sửa các trạng thái (sắp diễn ra, đang diễn ra, đã kết thúc, chương trình nổi bật), ngày bắt đầu, đã kết thúc, phân quyền quản trị đối với các quyền khác bao gồm: admin => kiểm duyệt => phỏng vấn => chuyên viên
+915  Trong quá trình diễn ra chương trình đối thoại trực tuyến admin có thể chỉnh sửa, bổ sung các thông tin, nội dung liên quan đến chương trình bất cứ thời điểm nào. Có quyền xuất bản, hủy xuất bản đối với câu hỏi câu trả lời bất kỳ khi thấy không phù hợp với các yêu cầu của chương trình.
+916  Người quản trị kích vào Thêm mới đối thoại:
+917  
+918 hinh2 Hình ảnh Module Thêm mới Đối thoại trực tuyến
+919 ListParagraph Tiêu đề: là nơi điền tên chương trình đối thoại
+920 ListParagraph Trạng thái của chương trình: Chưa diễn ra, đang diễn ra hay đã kết thúc
+921 ListParagraph Ngày bắt đầu: là ngày, tháng, năm mở mới một chương trình đối thoại trực tuyến, ngày bắt đầu tiếp nhận các câu hỏi của độc giả. Mục đích của mục này là chuẩn bị đầy đủ các nội dung trên, đến ngày ấn định bắt đầu mở cổng thì trên giao diện chính sẽ xuất hiện các nội dung như: tiêu đề, giới thiệu chi tiết về chương trình, đặc biệt là độc giả có thể gửi câu hỏi về chương trình thông qua module của chương trình.
+922 Style2 VIII. Module Tra cứu giá đất
+923  Module cho phép người quản trị đưa thông tin giá đất lên CTTĐT, người dùng có thể vào xem và tra cứu giá đất theo năm và theo địa dư hành chính
+924  
+925 hinh2 Hình ảnh Module Tra cứu giá đất
+926  Người dùng đăng nhập vào quản trị, chọn menu Quản trị/ Danh sách module
+927  Nhóm Module Đất đai gồm 2 module: Quản trị danh sách địa dư hành chính và Quản trị giá đất như hình dưới:
+928  
+929 hinh2 Hình ảnh Module Quản trị Tra cứu giá đất
+930  
+931  a. Quản trị danh sách địa dư hành chính
+932  Để sử dụng module, tại màn hình Danh sách module, người dùng chọn Quản trị danh sách địa dư hành chính.
+933  
+934 hinh2 Hình ảnh Module Quản trị danh sách dư địa chính
+935  Người dùng chọn nút lệnh Thêm mới nút cha để thêm danh sách địa dư hành chính, đề thêm mới đơn vị thành viên người dùng chọn đơn vị cha vừa thêm mới, sau đó chọn nút lệnh Thêm mới nút con. Sau khi nhập các thông tin người dùng chọn Cập nhật để lưu thông tin hoặc chọn Hủy bỏ để hủy các thao tác đã thực hiện.
+936  Lưu ý: Địa dư hành chính chỉ cho phép nhập 3 mức: cao nhất là Quận huyện hoặc thị trấn, tiếp đến phường xã thuộc quận huyện, cuối cùng là đường phố thuộc phường xã trên.
+937  b. Quản trị giá đất
+938  Để sử dụng module, tại màn hình Danh sách module, người dùng chọn Quản trị giá đất.
+939  Các bản ghi thông tin về giá đất có thể được đưa vào bất cứ địa dư hành chính nào (Quận, huyện, phường xã, đường phố).
+940  
+941 hinh2 Hình ảnh Module Quản trị giá đất
+942  Người dùng chọn nút lệnh Thêm mới để cập nhật giá đất, xuất hiện cửa số như hình dưới:
+943  
+944 hinh2 Hình ảnh Module thêm mới giá đất
+945  Thông tin giá đất bao gồm các trường sau: 
+946 ListParagraph Đơn giá năm: Thông tin đơn giá theo từng năm
+947 ListParagraph Thời gian hiệu lực từ ngày này đến ngày: Thời gian áp dựng đơn giá.
+948 ListParagraph Mốc xác định: Khoảng cách các mốc địa điểm xác định từ đâu đến đâu
+949 ListParagraph Loại đất: Thông tin loại đất.
+950 ListParagraph Hệ số điều chỉnh: Thông tin về hệ số điều chỉnh.
+951 ListParagraph Giá đất của các loại đất: Thông tin giá đất theo từng loại.
+952  Chức năng Tạo bản sao giá đất theo năm để tiết kiệm thời gian nhập liệu, người sử dụng có thể tạo các bản sao theo các năm nếu giá đất các năm giống nhau. Người dùng chọn nút lệnh Tạo bản sao giá đất theo năm để thực hiện thao tác sao chép.
+953  
+954 hinh2 Hình ảnh Module Quản trị Tạo bản sao giá đất theo năm
+955  Chức năng Chuyển đổi địa dư hành chính: Cho phép chuyển đổi giá đang sang vị trí địa dư hành chính khác. Người dùng tích chọn các giá đất cần chuyển sau đó chọn nút lệnh Chuyển đổi địa dư hành chính và chọn vị trí mới cần chuyển. Kết thúc chọn Chuyển đổi để thực hiện lưu thông tin.
+956  
+957 hinh2 Hình ảnh Module Quản trị Chuyển đổi dư địa hành chính
+958  Chức năng Tìm kiếm: cho phép người dùng tìm kiếm giá đất theo 2 tiêu chí là theo năm và theo loại đất.
+959  
+960 hinh2 Hình ảnh Module Tìm kiếm giá đất
+961  c. Module hiển thị Tra cứu giá đất
+962  Sau khi điền nội dung trong module quản trị, người quản trị kéo module hiển thị ra phía giao diện người dùng gồm 2 module hiển thị: Tra cứu giá đất và Danh sách địa dư hành chính như hình bên dưới:
+963  
+964 hinh2 Hình ảnh Module hiển thị giá đất
+965  Chức năng Tìm kiếm và Lọc theo địa dư hành chính khi kích vào từng đơn vị quận huyện
+966  
+967 hinh2 Hình ảnh Module Tìm giá đất theo Địa dư hành chính
+968 Style1 PHẦN VII. MODULE CHO Y TẾ
+969 Style2 I. Module báo cáo khám bệnh
+970  Báo cáo hoạt động khám chữa bệnh từ đơn vị y tế thành viên lên Sở Y tế
+971  
+972 hinh2 Hình ảnh Module Quản trị Báo cáo Y tế
+973 Heading3 a. Quản trị danh sách khám bệnh
+974  Cho phép người dùng tạo danh sách khám chữa bệnh, từ màn hình Danh sách Module, người dùng chọn module Quản trị danh sách khám bệnh.
+975  
+976 hinh2 Hình ảnh Module Thêm mới hoạt động khám chữa bệnh
+977  Để thêm mới một hoạt động khám chữa bệnh, người dùng chọn nút lệnh Thêm mới, sau đó nhập các thông tin có trên cửa sổ soạn thảo, kết thúc quá trình chọn Cập nhật để lưu thông tin.
+978  
+979  b. Báo cáo khám bệnh 
+980  Quản lý thông tin báo cáo hoạt động khám chữa bệnh từ các đơn vị thành viên: Thống kê theo thời điểm từ ngày đến ngày và xuất báo cáo ra file định dạng excel hoặc pdf.
+981  Để sử dụng module, từ màn hình Danh sách module người dùng chọn module Báo cáo khám bệnh.
+982  
+983 hinh2 Hình ảnh Module Quản trị Báo cáo khám chữa bệnh
+984 Style2 II. Module báo cáo điều trị
+985  Báo cáo hoạt động điều trị từ đơn vị y tế thành viên lên Sở Y tế
+986 Heading3 a. Quản trị danh sách điều trị
+987  Cho phép tạo danh sách khám chữa bệnh, từ màn hình Danh sách Module, người dùng chọn module Quản trị danh sách điều trị.
+988  
+989  Để thêm mới một danh sách điều trị, người dùng chọn nút lệnh Thêm mới, sau đó nhập các thông tin có trên cửa sổ soạn thảo, kết thúc quá trình chọn Cập nhật để lưu thông tin.
+990  
+991 hinh2 Hình ảnh Module Thêm mới hoạt động điều trị
+992  b. Báo cáo điều trị 
+993  Quản lý thông tin báo cáo hoạt động điều trị từ các đơn vị thành viên: Thống kê theo thời điểm từ ngày đến ngày và xuất báo cáo ra file định dạng excel hoặc pdf.
+994  Để sử dụng module, từ màn hình Danh sách module người dùng chọn module Báo cáo điều trị.
+995  
+996 hinh2 Hình ảnh Module Báo cáo hoạt động điều trị
+997 Style2 III. Module quản trị lịch sử thao tác báo cáo
+998  Cho phép người dùng quản lý thống kê nhật ký báo cáo,  từ màn hình Danh sách Module, người dùng chọn Quản trị lịch sử thao tác báo cáo.
+999 ListParagraph1 
+1000 hinh2 Hình ảnh Module quản trị lịch sử thao tác báo cáo
+1001 ListParagraph1 Chọn danh sách đơn vị y tế để xem báo cáo
+1002 ListParagraph1 Chọn kiểu hoạt động: khám chữa bệnh hoặc điều trị
+1003 ListParagraph1 Thống kê theo ngày tháng năm
+1004 ListParagraph1 Thao tác người dùng: Thêm, sửa, xóa
+1005 ListParagraph1 Kích nút Thống kê để xem báo cáo
+1006 Style1 PHẦN VIII. THIẾT LẬP ĐA NGÔN NGỮ
+1007 Style2 I. Thiết lập ngôn ngữ
+1008  Để thiết lập các ngôn ngữ cho website người quản trị chọn menu Quản trị/Cấu hình site, sau đó tại trường thông tin ngôn ngữ, người quản trị tích chọn các ngôn ngữ sẽ hiển thị.
+1009  
+1010 hinh2 Thiết lập ngôn ngữ
+1011  Sau khi lưu thông tin ngôn ngữ trên module Menu ngang ngoài giao diện sẽ hiển thị các lá cờ theo ứng với các ngôn ngữ đã thiết lập.
+1012  
+1013 hinh2 Hình ảnh ngôn ngữ sau khi được thiết lập
+1014  Tiếp theo người quản trị tiến hành soạn thảo các nội dung đa ngôn ngữ cho các module: Banner, Quản trị chuyên mục, Quản trị tin tức, Quản trị quảng cáo.
+1015 Style2 II. Đa ngôn ngữ module Quản trị Banner
+1016  Để thiết lập đa ngôn ngữ cho nội dung banner người quản trị cần tạo trước banner, sau khi có banner người dùng chọn nút lệnh  tại cột đa ngôn ngữ của danh sách. Sau khi cửa sổ soạn thảo nội dung hiện lên người dùng có thể lựa chọn các ngôn ngữ đã cấu hình để thêm các nội dung phù hợp. Sau mỗi ngôn ngữ người dùng cần chọn nút lệnh Cập nhật để lưu lại thông tin.
+1017  
+1018 hinh2 Cửa sổ đa ngôn ngữ module Banner
+1019  Kết quả sau khi soạn thảo nội dung đa ngôn ngữ:
+1020  
+1021 Style2 III. Đa ngôn ngữ module Quản trị Chuyên mục
+1022  Để thiết lập đa ngôn ngữ cho nội dung chuyên mục người quản trị chọn nút lệnh Sửa sau đó lựa chọn các ngôn ngữ đã cấu hình để thêm các nội dung phù hợp. Sau mỗi ngôn ngữ người dùng cần chọn nút lệnh Cập nhật để lưu lại thông tin.
+1023  
+1024 hinh2 Đa ngôn ngữ module Quản trị chuyên mục
+1025  Kết quả sau khi soạn thảo nội dung đa ngôn ngữ:
+1026  
+1027 Style2 IX. Đa ngôn ngữ module Quản trị tin tức
+1028  Để thiết lập đa ngôn ngữ cho nội dung tin tức người quản trị cần tạo trước bài viết, sau khi có bài viết người dùng chọn nút lệnh  tại cột đa ngôn ngữ của danh sách. Sau khi cửa sổ soạn thảo nội dung hiện lên người dùng có thể lựa chọn các ngôn ngữ đã cấu hình để thêm các nội dung phù hợp. Sau mỗi ngôn ngữ người dùng cần chọn nút lệnh Cập nhật để lưu lại thông tin.
+1029  
+1030 hinh2 Cửa sổ soạn thảo đa ngôn ngữ
+1031  Kết quả sau khi soạn thảo nội dung đa ngôn ngữ:
+1032  
+1033 Style2 V. Đa ngôn ngữ module Quảng cáo
+1034  Thao tác soản thảo nội dung đa ngôn ngữ như module Quản trị Banner.
