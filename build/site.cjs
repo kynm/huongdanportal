@@ -50,7 +50,7 @@ for(const service of services){
  fs.copyFileSync(slug+'/'+filename(guides[0]),slug+'/index.html')
  page('da-luu.html',template,'Hướng dẫn đã lưu',`Các bài hướng dẫn ${name} bạn đã lưu trên trình duyệt.`)
 }
-require('./home.cjs')(services,icons)
+require('./home.cjs')(services,icons,publish)
 for(const lesson of lessons){
  const {id,title,steps,role}=lesson
  const image='assets/'+id+'.jpg'

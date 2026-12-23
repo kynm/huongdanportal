@@ -41,6 +41,7 @@
 - [Tổ chức đối thoại trực tuyến | vnPortal](https://huongdansudung.io.vn/portal/to-chuc-doi-thoai-truc-tuyen.html): Hướng dẫn tổ chức đối thoại trực tuyến trên vnPortal. Tổ chức phiên hỏi đáp trực tuyến với một người dẫn chương trình và một hoặc nhiều khách mời.
 - [Tra cứu giá đất | vnPortal](https://huongdansudung.io.vn/portal/tra-cuu-gia-dat.html): Hướng dẫn tra cứu giá đất trên vnPortal. Trên cổng thông tin điện tử, chọn năm và địa bàn cần tra cứu để xem giá đất đã công bố.
 - [Tùy biến giao diện và module | vnPortal](https://huongdansudung.io.vn/portal/tuy-bien-giao-dien-va-module.html): Hướng dẫn tùy biến giao diện và module trên vnPortal. Trong trang quản trị, mở Phân quyền rồi chọn Kéo thả module để điều chỉnh bố cục trang.
+- [Website và trang quản trị xã, phường | vnPortal](https://huongdansudung.io.vn/portal/xa-phuong.html): Tìm website và liên kết đăng nhập quản trị vnPortal của 33 xã, phường theo tên hoặc tên miền.
 - [Xử lý thông tin liên hệ | vnPortal](https://huongdansudung.io.vn/portal/xu-ly-thong-tin-lien-he.html): Hướng dẫn xử lý thông tin liên hệ trên vnPortal. Mở phần quản trị liên hệ để duyệt thông tin gửi từ trang Liên hệ và trả lời người gửi.
 
 ## Video vnPortal theo vai trò

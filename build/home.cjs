@@ -1,7 +1,9 @@
 const fs=require('node:fs')
 const seo=require('./seo.cjs')
-module.exports=(services,icons)=>{
+module.exports=(services,icons,publish)=>{
  const {filename,escapeHTML:e}=require('../guide.js')(icons)
+ const directory=require('./communes.cjs')
+ const shortcut=`<a class="directory-link" href="${directory.path}">${icons.globe}${directory.title}${icons['arrow-right']}</a>`
  function menu(items,label,icon,href,css){
   if(!items.length)return ''
   const caption=icons[icon]+label
@@ -12,20 +14,26 @@ module.exports=(services,icons)=>{
  <img src="${e(s.image)}" alt="">
  <div><h3>${e(s.name)}</h3><p>${e(s.description)}</p>
  <small>${icons['book-open']} ${s.guides.length} bài hướng dẫn</small>
- <strong>Xem hướng dẫn ${icons['arrow-right']}</strong></div></a>`).join('')
+ <strong>Xem hướng dẫn ${icons['arrow-right']}</strong></div></a>${s.slug==='portal'?shortcut:''}`).join('')
  const rows=services.flatMap(s=>s.guides.map(g=>({
   name:s.name,title:g.title,url:s.slug+'/'+filename(g),category:g.category,
   rank:s.featured?.indexOf(g.id)??-1
  })))
+ const guideCount=rows.length
+ const logo=fs.readFileSync(__dirname+'/guide.html','utf8').match(/<svg.*?<\/svg>/)[0]
+ if(services.some(s=>s.slug==='portal')){
+  const {path,title,units,render}=directory
+  publish(path,render(icons,logo),title,`Tìm website và liên kết đăng nhập quản trị vnPortal của ${units.length} xã, phường theo tên hoặc tên miền.`,path,'vnPortal',{'@type':'CollectionPage'})
+  rows.push({name:'vnPortal',title,url:path,category:'admin link '+units.flat().join(' '),rank:-1})
+ }
  const list=rows.sort((a,b)=>(a.rank<0?Infinity:a.rank)-(b.rank<0?Infinity:b.rank)).map(r=>
  `<a href="${r.url}" data-category="${e(r.category)}" ${r.rank<0?'hidden':''}>${icons['file-text']}<span>${e(r.title)}<small>${e(r.name)}</small></span>${icons['chevron-right']}</a>`).join('')
- const logo=fs.readFileSync(__dirname+'/guide.html','utf8').match(/<svg.*?<\/svg>/)[0]
  fs.writeFileSync('index.html',`<!doctype html>
 <html lang="vi">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${seo.head('','Hướng dẫn sử dụng '+services.map(s=>s.name).join(', ')+' | Tài liệu và video',
- 'Tra cứu '+rows.length+' bài hướng dẫn sử dụng '+services.map(s=>s.name).join(', ')+'. Xem cách đăng nhập, phân quyền, đăng tin và quản trị cổng thông tin điện tử qua hình ảnh và video.',
+ 'Tra cứu '+guideCount+' bài hướng dẫn sử dụng '+services.map(s=>s.name).join(', ')+'. Xem cách đăng nhập, phân quyền, đăng tin và quản trị cổng thông tin điện tử qua hình ảnh và video.',
  {'@type':'WebSite',name:'Trung tâm hướng dẫn sử dụng'},'assets/trang-chu.jpg')}
 <link rel="stylesheet" href="home.css">
 <header><div class="wrap">

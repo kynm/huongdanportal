@@ -34,6 +34,9 @@ h2 svg{color:var(--blue);width:24px;height:24px}
 .card,.rows{border-radius:18px;border:1px solid var(--line);box-shadow:0 4px 15px #193f7108;overflow:hidden}
 .card{display:flex;position:relative;padding:36px 6%;background:linear-gradient(115deg,#f8fbff 6%,#e8f2ff);border-color:#cfe1fb;margin-bottom:20px;min-height:276px}
 .card:hover{border-color:#76a8ff;box-shadow:0 5px 18px #1462e916}
+.directory-link{display:flex;color:#155bd0;padding:16px;border:1px solid var(--line);border-radius:14px}
+.directory-link svg:last-child{margin-left:auto}
+.directory-link:hover{background:#f6faff;border-color:#76a8ff}
 .card img{position:absolute;width:55%;right:1%;top:50%;transform:translateY(-50%)}
 .card div{position:relative}
 h3{font-size:30px;letter-spacing:-1px;line-height:1.35}

@@ -11,11 +11,23 @@ for(const dir of ['.',...require('./services.cjs').map(s=>s.slug),'videos']){
  const files=fs.readdirSync(dir).filter(f=>f.endsWith('.html'))
  for(const file of files){
   const html=fs.readFileSync(path.join(dir,file),'utf8')
+  const communes=require('./communes.cjs')
+  const external=new Set()
+  if(dir+'/'+file===communes.path){
+   for(const [,prefix] of communes.units){
+    const origin='https://'+prefix+'web.vnptninhbinh.com.vn'
+    external.add(origin)
+    external.add(origin+'/Admin/Login.aspx')
+   }
+   assert.equal(external.size,communes.units.length*2)
+  }
   for(const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
+   if(external.delete(url))continue
    if(url.startsWith('#'))assert.ok(html.includes('id="'+url.slice(1)+'"'))
    else if(url.startsWith(base))assert.ok(urls.includes(url),url)
    else assert.ok(fs.existsSync(path.resolve(dir,url)),file+' '+url)
   }
+  assert.equal(external.size,0)
   if(file==='da-luu.html')assert.match(html,/name="robots" content="noindex"/)
   if(dir==='.'&&file!=='index.html'){
    assert.ok(html.includes('location.replace("portal/'+file+'"'))

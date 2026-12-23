@@ -14,6 +14,23 @@ for(const width of [390,1280]){
  await page.screenshot({path:'build/home'+width+'.png'})
  assert.equal(await page.evaluate(()=>document.body.scrollWidth),width)
 }
+await page.type('input','liem tuyen')
+await page.click('#results a[href="portal/xa-phuong.html"]')
+const visible=()=>page.$$eval('li:not([hidden])',items=>items.length)
+assert.equal(await visible(),33)
+for(const width of [320,390,768,1024,1280]){
+ await page.setViewport({width,height:920})
+ await page.evaluate(()=>document.fonts.ready)
+ assert.equal(await page.evaluate(()=>document.body.scrollWidth),width)
+}
+await page.click('button[value="Xã"]')
+assert.equal(await visible(),17)
+await page.type('input','dong van')
+assert.equal(await visible(),0)
+await page.click('button[value="Phường"]')
+assert.equal(await visible(),1)
+assert.equal(await page.$eval('li:not([hidden]) .saved',a=>a.href),'https://phuongdongvanweb.vnptninhbinh.com.vn/Admin/Login.aspx')
+await page.goto(root)
 await page.type('input','doi mat khau')
 assert.equal((await page.$$('.rows a:not([hidden])')).length,1)
 await page.click('#results button')
