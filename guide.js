@@ -27,12 +27,23 @@ function content(g){
  return `<p class="${s}">${html}</p>`
  }).join('')
 }
+function zaloSupport(){
+ if(!config.zaloGroup)return ''
+ return `<a class="zalo-support" href="${escapeHTML(config.zaloGroup)}" target="_blank" rel="noopener noreferrer">
+ <strong>Hỗ trợ ${escapeHTML(config.name)}</strong>
+ <span class="zalo-hint">Quét mã QR để vào nhóm</span>
+ <img src="zalo-qr.svg" width="148" height="148" alt="Mã QR nhóm Zalo">
+ <span class="zalo-action">Mở nhóm Zalo ${I('arrow-right')}</span>
+ </a>`
+}
 function article(g,role=0,next=null){
  return `<article>
  <div class="toolbar"><div class="crumb">${I('book-open')} Hướng dẫn ${I('chevron-right')} ${g.category}</div>
  <div class="actions">${config.videos?`<a href="../${config.videos}/${['quan-tri','quan-tri','bien-tap','chinh-quyen'][g.role||role||0]}.html">${I('images')} Video theo vai trò</a>`:''}<button id="save"></button><button id="print" aria-label="In hướng dẫn" title="In hướng dẫn">${I('printer')}</button></div></div>
- <h1>${g.title}</h1>${content(g)}
+ <h1>${g.title}</h1>${zaloSupport()}
+ <div class="guide-content">${content(g)}
  <div class="next">${next?`<a href="${filename(next)}">${next.title} ${I('arrow-right')}</a>`:''}</div>
+ </div>
  </article>`
 }
 return {filename,navigation,article,content,norm,escapeHTML}

@@ -44,6 +44,14 @@ await page.goto(new URL('portal/index.html',root).href)
 for(const width of [320,390,761,768,1024,1091,1271,1440]){
  await page.setViewport({width,height:960})
  console.log(width,await page.evaluate(()=>[document.body.scrollWidth,document.querySelector('main').scrollWidth]))
+ const support=await page.$eval('.zalo-support',a=>({
+  href:a.href,qrLoaded:a.querySelector('img').naturalWidth>0,
+  left:a.getBoundingClientRect().left,right:a.getBoundingClientRect().right,
+  contentRight:document.querySelector('.guide-content').getBoundingClientRect().right
+ }))
+ assert.equal(support.href,await page.$eval('.zalo',a=>a.href))
+ assert.ok(support.qrLoaded&&support.right<=width)
+ if(width>=1200)assert.ok(support.left>support.contentRight)
  if(width===1440||width===390)await page.screenshot({path:'build/'+width+'.png'})
 }
 
@@ -76,6 +84,7 @@ await page.waitForSelector('dialog[open]')
 await page.keyboard.press('Escape')
 await page.click('#saved')
 await page.waitForSelector('#saved[href="index.html"]')
+await page.waitForSelector('.zalo-support img',{visible:true})
 await page.reload()
 assert.equal((await page.$$('nav a')).length,1)
 await page.setViewport({width:320,height:800})

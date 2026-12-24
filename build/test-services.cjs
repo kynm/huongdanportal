@@ -31,6 +31,7 @@ async function run(){
   await page.click('#saved')
   await page.waitForSelector('#save[aria-pressed=true]')
   assert.equal(await page.$('.download'),null)
+  assert.equal(await page.$('.zalo-support'),null)
   assert.equal(await page.$('.actions a'),null)
   assert.deepEqual(errors,[])
   console.log('Multi-service search and bookmarks OK')

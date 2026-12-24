@@ -96,6 +96,42 @@ dialog button{position:fixed;right:12px;top:12px;background:white;border-radius:
 article h2{scroll-margin-top:20px}
 .note{background:#fff8e8;border-left:3px solid #efa91d;color:#754910;padding:12px 16px;border-radius:4px;font-size:15px}
 .next a{border-top:1px solid var(--line);padding-top:20px;margin-top:32px;justify-content:flex-end}
+main .zalo-support{
+ display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;
+ margin-bottom:22px;padding:12px 16px;color:var(--ink);background:#f6faff;
+ border:1px solid #cfdef5;border-radius:12px;font-size:14px;line-height:1.5
+}
+.zalo-support strong{font-size:17px;font-weight:700;letter-spacing:-.02em}
+.zalo-hint{font-size:13px;color:var(--sub);font-weight:400}
+.zalo-support img{grid-column:2;grid-row:1/4;width:111px;height:auto;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
+.zalo-action{display:flex;align-items:center;justify-content:center;gap:6px;width:fit-content;padding:10px 14px;margin-top:6px;border-radius:8px;background:var(--blue);color:white}
+.zalo-action svg{transform:rotate(-45deg)}
+main .zalo-support:hover{text-decoration:none;border-color:#9bbdf6}
+.zalo-support:is(:hover,:focus-visible) .zalo-action{background:#114db4}
+@media screen and (min-width:1200px){
+ article:has(.zalo-support){
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,900px) 212px;
+  grid-template-rows:auto auto 1fr;column-gap:32px;max-width:1388px;padding-inline:3%
+ }
+ article:has(.zalo-support)>*{grid-column:2;min-width:0}
+ article .zalo-support{
+  grid-column:3;grid-row:1/4;align-self:start;position:sticky;top:30px;
+  display:flex;flex-direction:column;padding:18px;gap:4px;text-align:center
+ }
+ .zalo-support img{width:148px;margin:12px 0 6px}
+ .zalo-action{width:100%}
+}
+@media(max-width:420px){
+ main .zalo-support{padding:10px 12px;gap:4px 8px}
+ .zalo-support strong{font-size:15px}
+ .zalo-action{font-size:13px;padding:10px}
+}
+@media(max-width:359px){
+ .zalo-hint{display:none}
+ .zalo-support img{grid-row:1/3}
+ .zalo-support strong{align-self:end}
+ .zalo-action{align-self:start}
+}
 @media(max-width:900px){
 .layout{grid-template-columns:280px minmax(0,1fr)}
 .label{display:none}
@@ -131,7 +167,7 @@ article{padding:18px 5% 40px}
 .download svg,.crumb svg:first-child{display:none}
 }
 @media print{
-header,aside,#toggle,.toolbar,.jump,.next,form{display:none!important}
+header,aside,#toggle,.toolbar,.jump,.next,form,.zalo-support{display:none!important}
 body,.layout,main{height:auto;display:block;overflow:visible}
 article{padding:0}
 .picture img{max-height:65vh}.picture{break-inside:avoid}h2{break-after:avoid}

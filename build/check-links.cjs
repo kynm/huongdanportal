@@ -13,26 +13,31 @@ for(const dir of ['.',...services.map(s=>s.slug),'videos']){
  for(const file of files){
   const html=fs.readFileSync(path.join(dir,file),'utf8')
   const communes=require('./communes.cjs')
-  const external=new Set()
+  const external=[]
   if(dir+'/'+file===communes.path){
    for(const [,prefix] of communes.units){
     const origin='https://'+prefix+'web.vnptninhbinh.com.vn'
-    external.add(origin)
-    external.add(origin+'/Admin/Login.aspx')
+    external.push(origin,origin+'/Admin/Login.aspx')
    }
-   assert.equal(external.size,communes.units.length*2)
+   assert.equal(new Set(external).size,communes.units.length*2)
   }else{
    for(const {slug,zaloGroup} of services){
-    if(zaloGroup&&(dir===slug||(dir==='.'&&file==='index.html')))external.add(zaloGroup)
+    if(!zaloGroup)continue
+    if(dir===slug||(dir==='.'&&file==='index.html'))external.push(zaloGroup)
+    if(dir===slug&&file!=='da-luu.html'){
+     external.push(zaloGroup)
+     assert.ok(html.includes('src="zalo-qr.svg"'),file)
+    }
    }
   }
   for(const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
-   if(external.delete(url))continue
+   const index=external.indexOf(url)
+   if(index!==-1){external.splice(index,1);continue}
    if(url.startsWith('#'))assert.ok(html.includes('id="'+url.slice(1)+'"'))
    else if(url.startsWith(base))assert.ok(urls.includes(url),url)
    else assert.ok(fs.existsSync(path.resolve(dir,url)),file+' '+url)
   }
-  assert.equal(external.size,0)
+  assert.deepEqual(external,[],file)
   if(file==='da-luu.html')assert.match(html,/name="robots" content="noindex"/)
   if(dir==='.'&&file!=='index.html'){
    assert.ok(html.includes('location.replace("portal/'+file+'"'))

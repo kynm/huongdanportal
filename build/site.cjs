@@ -1,4 +1,5 @@
 const fs=require('node:fs')
+const {renderSVG}=require('uqr')
 const {icons}=require('./generate.cjs')
 const services=require('./services.cjs')
 const lessons=require('./video/page.cjs')
@@ -24,7 +25,8 @@ for(const service of services){
   ids.add(g.id)
  }
  fs.mkdirSync(slug,{recursive:true})
- fs.writeFileSync(slug+'/data.js','const icons='+JSON.stringify(icons)+',guides='+JSON.stringify(guides)+',service='+JSON.stringify({name,storage:storage||slug+'-saved',videos}))
+ if(zaloGroup)fs.writeFileSync(slug+'/zalo-qr.svg',renderSVG(zaloGroup,{ecc:'M',border:4,pixelSize:1,blackColor:'#122340'}))
+ fs.writeFileSync(slug+'/data.js','const icons='+JSON.stringify(icons)+',guides='+JSON.stringify(guides)+',service='+JSON.stringify({name,storage:storage||slug+'-saved',videos,zaloGroup}))
  const template=guideTemplate.replaceAll('vnPortal',escapeHTML(name))
   .replace('<a class="zalo"></a>',zaloGroup?`<a class="zalo" href="${escapeHTML(zaloGroup)}" target="_blank" rel="noopener noreferrer" aria-label="Nhóm Zalo hỗ trợ ${escapeHTML(name)}">${icons['message-square-text']}<span><span>Hỗ trợ qua </span>Zalo</span></a>`:'')
   .replace(/<a class="download".*?<\/a>/,document?`<a class="download" aria-label="Tải tài liệu" download href="../${escapeHTML(document)}"></a>`:'')
