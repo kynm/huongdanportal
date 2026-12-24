@@ -15,7 +15,7 @@ function publish(path,html,title,description,canonical,brand="vnPortal",entity,i
 }
 const reserved=new Set(['build','assets','media','videos'])
 for(const service of services){
- const {slug,name,guides,storage,document,videos}=service
+ const {slug,name,guides,storage,document,videos,zaloGroup}=service
  if(reserved.has(slug)||!/^[a-z0-9-]+$/.test(slug)||!guides.length)throw Error(slug)
  reserved.add(slug)
  const ids=new Set()
@@ -26,6 +26,7 @@ for(const service of services){
  fs.mkdirSync(slug,{recursive:true})
  fs.writeFileSync(slug+'/data.js','const icons='+JSON.stringify(icons)+',guides='+JSON.stringify(guides)+',service='+JSON.stringify({name,storage:storage||slug+'-saved',videos}))
  const template=guideTemplate.replaceAll('vnPortal',escapeHTML(name))
+  .replace('<a class="zalo"></a>',zaloGroup?`<a class="zalo" href="${escapeHTML(zaloGroup)}" target="_blank" rel="noopener noreferrer" aria-label="Nhóm Zalo hỗ trợ ${escapeHTML(name)}">${icons['message-square-text']}<span><span>Hỗ trợ qua </span>Zalo</span></a>`:'')
   .replace(/<a class="download".*?<\/a>/,document?`<a class="download" aria-label="Tải tài liệu" download href="../${escapeHTML(document)}"></a>`:'')
  const view=require('../guide.js')(icons,service)
  function page(file,html,title,description,guide){

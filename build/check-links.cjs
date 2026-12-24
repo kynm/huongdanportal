@@ -7,7 +7,8 @@ const pending=new Set(urls)
 assert.equal(pending.size,urls.length)
 assert.ok(fs.readFileSync('robots.txt','utf8').includes('Sitemap: '+base+'sitemap.xml'))
 const directory=fs.readFileSync('llms.txt','utf8')
-for(const dir of ['.',...require('./services.cjs').map(s=>s.slug),'videos']){
+const services=require('./services.cjs')
+for(const dir of ['.',...services.map(s=>s.slug),'videos']){
  const files=fs.readdirSync(dir).filter(f=>f.endsWith('.html'))
  for(const file of files){
   const html=fs.readFileSync(path.join(dir,file),'utf8')
@@ -20,6 +21,10 @@ for(const dir of ['.',...require('./services.cjs').map(s=>s.slug),'videos']){
     external.add(origin+'/Admin/Login.aspx')
    }
    assert.equal(external.size,communes.units.length*2)
+  }else{
+   for(const {slug,zaloGroup} of services){
+    if(zaloGroup&&(dir===slug||(dir==='.'&&file==='index.html')))external.add(zaloGroup)
+   }
   }
   for(const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
    if(external.delete(url))continue

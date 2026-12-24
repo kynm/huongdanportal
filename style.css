@@ -18,6 +18,8 @@ header{border-bottom:1px solid var(--line)}
 .brand svg{width:36px;height:36px}
 .label{padding-left:24px;border-left:1px solid var(--line);font-size:16px;font-weight:550}
 #saved{margin-left:auto}
+.zalo{color:var(--blue);padding:9px 12px;border:1px solid #cfdef5;border-radius:8px;background:#f6faff;white-space:nowrap}
+.zalo:hover{background:#e5efff}
 .download{padding:10px 16px;border-radius:8px;color:white;background:var(--blue)}
 .download:hover{background:#114db4}
 #toggle{display:none}
@@ -141,8 +143,21 @@ article{padding:0}
  .label{display:flex;font-size:13px;padding-left:10px}
  .bar{gap:10px}
 }
-@media(max-width:580px){
- .label,.download{font-size:0;gap:0}
- .label:after{content:'Dịch vụ';font-size:13px}
+@media(max-width:640px){
+ .download{font-size:0;gap:0}
  .download svg{display:block}
+}
+@media(max-width:580px){
+ .zalo{padding:7px 8px}
+ .zalo svg,.zalo span span{display:none}
+ .label{font-size:0;gap:0}
+ .label:after{content:'Dịch vụ';font-size:13px}
+}
+@media(max-width:389px){
+ .bar{gap:6px}
+ #saved svg{display:none}
+}
+@media(max-width:340px){
+ .bar .brand{font-size:18px}
+ .bar .brand svg{width:23px}
 }

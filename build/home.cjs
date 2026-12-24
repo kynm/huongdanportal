@@ -14,7 +14,9 @@ module.exports=(services,icons,publish)=>{
  <img src="${e(s.image)}" alt="">
  <div><h3>${e(s.name)}</h3><p>${e(s.description)}</p>
  <small>${icons['book-open']} ${s.guides.length} bài hướng dẫn</small>
- <strong>Xem hướng dẫn ${icons['arrow-right']}</strong></div></a>${s.slug==='portal'?shortcut:''}`).join('')
+ <strong>Xem hướng dẫn ${icons['arrow-right']}</strong></div></a>
+ ${s.zaloGroup?`<a class="directory-link" href="${e(s.zaloGroup)}" target="_blank" rel="noopener noreferrer">${icons['message-square-text']}Nhóm Zalo hỗ trợ ${e(s.name)}${icons['arrow-right']}</a>`:''}
+ ${s.slug==='portal'?shortcut:''}`).join('')
  const rows=services.flatMap(s=>s.guides.map(g=>({
   name:s.name,title:g.title,url:s.slug+'/'+filename(g),category:g.category,
   rank:s.featured?.indexOf(g.id)??-1
